@@ -1,0 +1,791 @@
+{
+  "language": "Kazakh",
+
+  "consonants": [
+    {
+      "full": "А",
+      "sound": "a",
+      "examples": {
+        "full": {
+          "word": "Аға",
+          "sound": "agha",
+          "meaning": "uncle"
+        }
+      }
+    },
+    {
+      "full": "Ә",
+      "sound": "ae",
+      "examples": {
+        "full": {
+          "word": "Әке",
+          "sound": "aeke",
+          "meaning": "father"
+        }
+      }
+    },
+    {
+      "full": "Б",
+      "sound": "b",
+      "examples": {
+        "full": {
+          "word": "Бауыр",
+          "sound": "bawyr",
+          "meaning": "brother"
+        }
+      }
+    },
+    {
+      "full": "В",
+      "sound": "v",
+      "examples": {
+        "full": {
+          "word": "Су",
+          "sound": "su",
+          "meaning": "water"
+        }
+      }
+    },
+    {
+      "full": "Г",
+      "sound": "g",
+      "examples": {
+        "full": {
+          "word": "Қала",
+          "sound": "qala",
+          "meaning": "city"
+        }
+      }
+    },
+    {
+      "full": "Ғ",
+      "sound": "gh",
+      "examples": {
+        "full": {
+          "word": "Ғылым",
+          "sound": "ghylym",
+          "meaning": "science"
+        }
+      }
+    },
+    {
+      "full": "Д",
+      "sound": "d",
+      "examples": {
+        "full": {
+          "word": "Үй",
+          "sound": "uy",
+          "meaning": "house"
+        }
+      }
+    },
+    {
+      "full": "Е",
+      "sound": "ye",
+      "examples": {
+        "full": {
+          "word": "Тамақ",
+          "sound": "tamak",
+          "meaning": "food"
+        }
+      }
+    },
+    {
+      "full": "Ё",
+      "sound": "yo",
+      "examples": {
+        "full": {
+          "word": "Ёл",
+          "sound": "yol",
+          "meaning": "road"
+        }
+      }
+    },
+    {
+      "full": "Ж",
+      "sound": "zh",
+      "examples": {
+        "full": {
+          "word": "Өмір",
+          "sound": "omir",
+          "meaning": "life"
+        }
+      }
+    },
+    {
+      "full": "З",
+      "sound": "z",
+      "examples": {
+        "full": {
+          "word": "Жер",
+          "sound": "zher",
+          "meaning": "earth"
+        }
+      }
+    },
+    {
+      "full": "И",
+      "sound": "i",
+      "examples": {
+        "full": {
+          "word": "Аты",
+          "sound": "aty",
+          "meaning": "name"
+        }
+      }
+    },
+    {
+      "full": "Й",
+      "sound": "y",
+      "examples": {
+        "full": {
+          "word": "Йогурт",
+          "sound": "yogurt",
+          "meaning": "yogurt"
+        }
+      }
+    },
+    {
+      "full": "К",
+      "sound": "k",
+      "examples": {
+        "full": {
+          "word": "Кітап",
+          "sound": "kitap",
+          "meaning": "book"
+        }
+      }
+    },
+    {
+      "full": "Қ",
+      "sound": "q",
+      "examples": {
+        "full": {
+          "word": "Қалам",
+          "sound": "qalam",
+          "meaning": "pen"
+        }
+      }
+    },
+    {
+      "full": "Л",
+      "sound": "l",
+      "examples": {
+        "full": {
+          "word": "Ай",
+          "sound": "ay",
+          "meaning": "moon"
+        }
+      }
+    },
+    {
+      "full": "М",
+      "sound": "m",
+      "examples": {
+        "full": {
+          "word": "Ана",
+          "sound": "ana",
+          "meaning": "mother"
+        }
+      }
+    },
+    {
+      "full": "Н",
+      "sound": "n",
+      "examples": {
+        "full": {
+          "word": "Аспан",
+          "sound": "aspan",
+          "meaning": "sky"
+        }
+      }
+    },
+    {
+      "full": "Ң",
+      "sound": "ng",
+      "examples": {
+        "full": {
+          "word": "Құлақ",
+          "sound": "qulaq",
+          "meaning": "ear"
+        }
+      }
+    },
+    {
+      "full": "О",
+      "sound": "o",
+      "examples": {
+        "full": {
+          "word": "Терезе",
+          "sound": "terese",
+          "meaning": "window"
+        }
+      }
+    },
+    {
+      "full": "Ө",
+      "sound": "o",
+      "examples": {
+        "full": {
+          "word": "Өте",
+          "sound": "ote",
+ "meaning": "very"
+        }
+      }
+    },
+    {
+      "full": "П",
+      "sound": "p",
+      "examples": {
+        "full": {
+          "word": "Әке",
+          "sound": "aeke",
+          "meaning": "father"
+        }
+      }
+    },
+    {
+      "full": "Р",
+      "sound": "r",
+      "examples": {
+        "full": {
+          "word": "Қол",
+          "sound": "kol",
+          "meaning": "hand"
+        }
+      }
+    },
+    {
+      "full": "С",
+      "sound": "s",
+      "examples": {
+        "full": {
+          "word": "Күн",
+          "sound": "kun",
+          "meaning": "sun"
+        }
+      }
+    },
+    {
+      "full": "Т",
+      "sound": "t",
+      "examples": {
+        "full": {
+          "word": "Телефон",
+          "sound": "telefon",
+          "meaning": "phone"
+        }
+      }
+    },
+    {
+      "full": "У",
+      "sound": "u",
+      "examples": {
+        "full": {
+          "word": "Көше",
+          "sound": "koshe",
+          "meaning": "street"
+        }
+      }
+    },
+    {
+      "full": "Ұ",
+      "sound": "u",
+      "examples": {
+        "full": {
+          "word": "Ұзын",
+          "sound": "uzyn",
+          "meaning": "long"
+        }
+      }
+    },
+    {
+      "full": "Ү",
+      "sound": "u",
+      "examples": {
+        "full": {
+          "word": "Үй",
+          "sound": "uy",
+          "meaning": "house"
+        }
+      }
+    },
+    {
+      "full": "Ф",
+      "sound": "f",
+      "examples": {
+        "full": {
+          "word": "Тегі",
+          "sound": "tegi",
+          "meaning": "surname"
+        }
+      }
+    },
+    {
+      "full": "Х",
+      "sound": "kh",
+      "examples": {
+        "full": {
+          "word": "Нан",
+          "sound": "nan",
+          "meaning": "bread"
+        }
+      }
+    },
+    {
+      "full": "Һ",
+      "sound": "h",
+      "examples": {
+        "full": {
+          "word": "Һауын",
+          "sound": "hauyn",
+          "meaning": "weather"
+        }
+      }
+    },
+    {
+      "full": "Ц",
+      "sound": "ts",
+      "examples": {
+        "full": {
+          "word": "Түс",
+          "sound": "tus",
+          "meaning": "color"
+        }
+      }
+    },
+    {
+      "full": "Ч",
+      "sound": "ch",
+      "examples": {
+        "full": {
+          "word": "Сағат",
+          "sound": "saghat",
+          "meaning": "hour"
+        }
+      }
+    },
+    {
+      "full": "Ш",
+      "sound": "sh",
+      "examples": {
+        "full": {
+          "word": "Мектеп",
+          "sound": "mektep",
+          "meaning": "school"
+        }
+      }
+    },
+    {
+      "full": "Щ",
+      "sound": "shch",
+      "examples": {
+        "full": {
+          "word": "Щука",
+          "sound": "shchuka",
+          "meaning": "pike"
+        }
+      }
+    },
+    {
+      "full": "Ъ",
+      "sound": "hard sign",
+      "examples": {
+        "full": {
+          "word": "Кіріс",
+          "sound": "kiris",
+          "meaning": "entrance"
+        }
+      }
+    },
+    {
+      "full": "Ы",
+      "sound": "y",
+      "examples": {
+        "full": {
+          "word": "Ығы",
+          "sound": "ygy",
+          "meaning": "ygy"
+        }
+      }
+    },
+    {
+      "full": "І",
+      "sound": "i",
+      "examples": {
+        "full": {
+          "word": "Іс",
+          "sound": "is",
+          "meaning": "work"
+        }
+      }
+    },
+    {
+      "full": "Ь",
+      "sound": "soft sign",
+      "examples": {
+        "full": {
+          "word": "Ана",
+          "sound": "ana",
+          "meaning": "mother"
+        }
+      }
+    },
+    {
+      "full": "Э",
+      "sound": "e",
+      "examples": {
+        "full": {
+          "word": "Бұл",
+          "sound": "bul",
+          "meaning": "this"
+        }
+      }
+    },
+    {
+      "full": "Ю",
+      "sound": "yu",
+      "examples": {
+        "full": {
+          "word": "Оңтүстік",
+          "sound": "ongtustik",
+          "meaning": "south"
+        }
+      }
+    },
+    {
+      "full": "Я",
+      "sound": "ya",
+      "examples": {
+        "full": {
+          "word": "Алма",
+          "sound": "alma",
+          "meaning": "apple"
+        }
+      }
+    }
+  ],
+
+  "vowelSigns": {
+    "a": "а",
+    "ae": "ә",
+    "e": "е",
+    "i": "и",
+    "o": "о",
+    "oe": "ө",
+    "u": "у",
+    "uu": "ұ",
+    "uu2": "ү",
+    "y": "ы",
+    "i2": "і"
+  },
+
+  "vocabulary": [
+    { "word": "Сәлеметсіз бе", "sound": "salemetsiz be", "meaning": "hello" },
+    { "word": "Рахмет", "sound": "rakhmet", "meaning": "thank you" },
+    { "word": "Өтініш", "sound": "otinish", "meaning": "please" },
+    { "word": "Иә", "sound": "iya", "meaning": "yes" },
+    { "word": "Жоқ", "sound": "zhok", "meaning": "no" },
+    { "word": "Мен", "sound": "men", "meaning": "I" },
+    { "word": "Сен", "sound": "sen", "meaning": "you (informal)" },
+    { "word": "Сіз", "sound": "siz", "meaning": "you (formal)" },
+    { "word": "Ол", "sound": "ol", "meaning": "he" },
+    { "word": "Ол", "sound": "ol", "meaning": "she" },
+    { "word": "Күн", "sound": "kun", "meaning": "day" },
+    { "word": "Түн", "sound": "tun", "meaning": "night" },
+    { "word": "Дос", "sound": "dos", "meaning": "friend" },
+    { "word": "Отбасы", "sound": "otbasy", "meaning": "family" },
+    { "word": "Махаббат", "sound": "makhabbat", "meaning": "love" },
+    { "word": "Тамақ", "sound": "tamak", "meaning": "food" },
+    { "word": "Сусын", "sound": "susyn", "meaning": "drink" },
+    { "word": "Үй", "sound": "uy", "meaning": "house" },
+    { "word": "Қала", "sound": "qala", "meaning": "city" },
+    { "word": "Ел", "sound": "el", "meaning": "country" }
+  ],
+
+  "sentences": [
+    {
+      "kazakh": "Сәлеметсіз бе, қалайсыз?",
+      "transliteration": "Salemetsiz be, qalaysyz?",
+      "english": "Hello, how are you?",
+      "words": ["Сәлеметсіз", "бе", "қалайсыз"]
+    },
+    {
+      "kazakh": "Мен қазақ тілін үйренемін",
+      "transliteration": "Men qazaq tilin uiremin",
+      "english": "I am learning Kazakh",
+      "words": ["Мен", "қазақ", "тілін", "үйренемін"]
+    },
+    {
+      "kazakh": "Менің итім бар",
+      "transliteration": "Mening itim bar",
+      "english": "I have a dog",
+      "words": ["Менің", "итім", "бар"]
+    },
+    {
+      "kazakh": "Бүгін жақсы күн",
+      "transliteration": "Bughin zhaqsy kun",
+      "english": "Today is a good day",
+      "words": ["Бүгін", "жақсы", "күн"]
+    },
+    {
+      "kazakh": "Мен жеуді жақсы көремін",
+      "transliteration": "Men zheudy zhaqsy koremin",
+      "english": "I love to eat",
+      "words": ["Мен", "жеуді", "жақсы", "көремін"]
+    },
+    {
+      "kazakh": "Сенің үйің қайда?",
+      "transliteration": "Sening uying qayda?",
+      "english": "Where is your house?",
+      "words": ["Сенің", "үйің", "қайда"]
+    },
+    {
+      "kazakh": "Менің үйім үлкен",
+      "transliteration": "Mening uyim ulken",
+      "english": "My house is big",
+      "words": ["Менің", "үйім", "үлкен"]
+    },
+    {
+      "kazakh": "Мен үйге барып келгім келеді",
+      "transliteration": "Men uyge baryp kelgim keledi",
+      "english": "I want to go home",
+      "words": ["Мен", "үйге", "барып", "келгім", "келеді"]
+    },
+    {
+      "kazakh": "Су суық",
+      "transliteration": "Su suq",
+      "english": "The water is cold",
+      "words": ["Су", "суық"]
+    },
+    {
+      "kazakh": "Мен су ішемін",
+      "transliteration": "Men su ishemin",
+      "english": "I drink water",
+      "words": ["Мен", "су", "ішемін"]
+    },
+    {
+      "kazakh": "Менің досым жақсы",
+      "transliteration": "Mening dosym zhaqsy",
+      "english": "My friend is good",
+      "words": ["Менің", "досым", "жақсы"]
+    },
+    {
+      "kazakh": "Біз мектепке барамыз",
+      "transliteration": "Biz mektepke baramyz",
+      "english": "We go to school",
+      "words": ["Біз", "мектепке", "барамыз"]
+    },
+    {
+      "kazakh": "Кітап қызықты",
+      "transliteration": "Kitap qyqty",
+      "english": "The book is interesting",
+      "words": ["Кітап", "қызықты"]
+    },
+    {
+      "kazakh": "Мен кітап оқимын",
+      "transliteration": "Men kitap oqymyn",
+      "english": "I read a book",
+      "words": ["Мен", "кітап", "оқимын"]
+    },
+    {
+      "kazakh": "Күн жарқырайды",
+      "transliteration": "Kun zharqyraydy",
+      "english": "The sun shines",
+      "words": ["Күн", "жарқырайды"]
+    },
+    {
+      "kazakh": "Ай әдемі",
+      "transliteration": "Ay ademi",
+      "english": "The moon is beautiful",
+      "words": ["Ай", "әдемі"]
+    }
+  ],
+
+  "stories": {
+    "story1": {
+      "title": "The Family",
+      "content": [
+        { "word": "Бұл", "sound": "bul", "meaning": "this" },
+        { "word": "менің", "sound": "mening", "meaning": "my" },
+        { "word": "отбасым", "sound": "otbasym", "meaning": "family" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Менің", "sound": "mening", "meaning": "my" },
+        { "word": "әкем", "sound": "aekem", "meaning": "father" },
+        { "word": "офисте", "sound": "ofiste", "meaning": "in office" },
+        { "word": "жұмыс", "sound": "zhumys", "meaning": "works" },
+        { "word": "істейді", "sound": "isteydi", "meaning": "does" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Анам", "sound": "anam", "meaning": "mother" },
+        { "word": "асханада", "sound": "ashanada", "meaning": "in kitchen" },
+        { "word": "тамақ", "sound": "tamak", "meaning": "food" },
+        { "word": "дайындайды", "sound": "dayynady", "meaning": "prepares" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Менің", "sound": "mening", "meaning": "I have" },
+        { "word": "ағам", "sound": "agham", "meaning": "brother" },
+        { "word": "және", "sound": "zhane", "meaning": "and" },
+        { "word": "апам", "sound": "apam", "meaning": "sister" },
+        { "word": "бар", "sound": "bar", "meaning": "there is" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Біз", "sound": "biz", "meaning": "we" },
+        { "word": "отбасымызды", "sound": "otbasymyzdy", "meaning": "our family" },
+        { "word": "өте", "sound": "ote", "meaning": "very" },
+        { "word": "жақсы", "sound": "zhaqsy", "meaning": "good" },
+        { "word": "көреміз", "sound": "koremiz", "meaning": "love" },
+        { "word": ".", "sound": ".", "meaning": "." }
+      ]
+    },
+    "story2": {
+      "title": "At the Market",
+      "content": [
+        { "word": "Мен", "sound": "men", "meaning": "I" },
+        { "word": "базарға", "sound": "bazarha", "meaning": "to market" },
+        { "word": "барамын", "sound": "baramyn", "meaning": "go" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Базар", "sound": "bazar", "meaning": "market" },
+        { "word": "толы", "sound": "toly", "meaning": "full" },
+        { "word": "және", "sound": "zhane", "meaning": "and" },
+        { "word": "қызу", "sound": "qyzu", "meaning": "busy" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Мен", "sound": "men", "meaning": "I" },
+        { "word": "алма", "sound": "alma", "meaning": "apple" },
+        { "word": "және", "sound": "zhane", "meaning": "and" },
+        { "word": "нан", "sound": "nan", "meaning": "bread" },
+        { "word": "аламын", "sound": "alamyn", "meaning": "buy" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Алмалар", "sound": "almalar", "meaning": "apples" },
+        { "word": "жасыл", "sound": "zhasyl", "meaning": "green" },
+        { "word": "және", "sound": "zhane", "meaning": "and" },
+        { "word": "дәмді", "sound": "demdi", "meaning": "tasty" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Нан", "sound": "nan", "meaning": "bread" },
+        { "word": "жаңа", "sound": "zhaqa", "meaning": "fresh" },
+        { "word": "және", "sound": "zhane", "meaning": "and" },
+        { "word": "жылы", "sound": "zhyly", "meaning": "warm" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Мен", "sound": "men", "meaning": "I" },
+        { "word": "саудагерге", "sound": "saudagerge", "meaning": "to seller" },
+        { "word": "ақша", "sound": "aksha", "meaning": "money" },
+        { "word": "беремін", "sound": "biremin", "meaning": "pay" },
+        { "word": ".", "sound": ".", "meaning": "." }
+      ]
+    },
+    "story3": {
+      "title": "A Day at School",
+      "content": [
+        { "word": "Мен", "sound": "men", "meaning": "I" },
+        { "word": "таңертең", "sound": "tangerten", "meaning": "in morning" },
+        { "word": "тұрамын", "sound": "turamyn", "meaning": "get up" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Мен", "sound": "men", "meaning": "I" },
+        { "word": "мектепке", "sound": "mektepke", "meaning": "to school" },
+        { "word": "барамын", "sound": "baramyn", "meaning": "go" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Мұғалім", "sound": "mugalim", "meaning": "teacher" },
+        { "word": "бізге", "sound": "bizge", "meaning": "to us" },
+        { "word": "қазақ", "sound": "qazaq", "meaning": "Kazakh" },
+        { "word": "тілін", "sound": "tilin", "meaning": "language" },
+        { "word": "үйретеді", "sound": "uiredi", "meaning": "teaches" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Біз", "sound": "biz", "meaning": "we" },
+        { "word": "дәптерге", "sound": "depterge", "meaning": "in notebook" },
+        { "word": "жазамыз", "sound": "hazamyz", "meaning": "write" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Достарым", "sound": "dostarym", "meaning": "my friends" },
+        { "word": "жақсы", "sound": "zhaqsy", "meaning": "good" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Біз", "sound": "biz", "meaning": "we" },
+        { "word": "демалыста", "sound": "demalysta", "meaning": "on break" },
+        { "word": "ойнамыз", "sound": "oynamyz", "meaning": "play" },
+        { "word": ".", "sound": ".", "meaning": "." }
+      ]
+    },
+    "story4": {
+      "title": "In the Park",
+      "content": [
+        { "word": "Саябақ", "sound": "sayabaq", "meaning": "park" },
+        { "word": "әдемі", "sound": "ademi", "meaning": "beautiful" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Сонда", "sound": "sonda", "meaning": "there" },
+        { "word": "көп", "sound": "kop", "meaning": "many" },
+        { "word": "ағаштар", "sound": "aghashtar", "meaning": "trees" },
+        { "word": "және", "sound": "zhane", "meaning": "and" },
+        { "word": "гүлдер", "sound": "gulder", "meaning": "flowers" },
+        { "word": "бар", "sound": "bar", "meaning": "there is" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Мен", "sound": "men", "meaning": "I" },
+        { "word": "итіммен", "sound": "itimmen", "meaning": "with my dog" },
+        { "word": "серугенемін", "sound": "serugenemin", "meaning": "walk" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Итем", "sound": "item", "meaning": "the dog" },
+        { "word": "жүгіреді", "sound": "zhugiredi", "meaning": "runs" },
+        { "word": "және", "sound": "zhane", "meaning": "and" },
+        { "word": "секіреді", "sound": "sekiredi", "meaning": "jumps" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Балалар", "sound": "balar", "meaning": "children" },
+        { "word": "шөпте", "sound": "shepte", "meaning": "on grass" },
+        { "word": "ойнайды", "sound": "oynaydy", "meaning": "play" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Күн", "sound": "kun", "meaning": "sun" },
+        { "word": "аспанда", "sound": "aspanda", "meaning": "in sky" },
+        { "word": "жарқырайды", "sound": "zharqyraydy", "meaning": "shines" },
+        { "word": ".", "sound": ".", "meaning": "." }
+      ]
+    },
+    "story5": {
+      "title": "Cooking Dinner",
+      "content": [
+        { "word": "Мен", "sound": "men", "meaning": "I" },
+        { "word": "кешкі", "sound": "keski", "meaning": "dinner" },
+        { "word": "тамақ", "sound": "tamak", "meaning": "food" },
+        { "word": "даярлаймын", "sound": "dayarlaymyn", "meaning": "prepare" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Мен", "sound": "men", "meaning": "I" },
+        { "word": "салатқа", "sound": "salatqa", "meaning": "for salad" },
+        { "word": "көкөніс", "sound": "kokonis", "meaning": "vegetables" },
+        { "word": "кесемін", "sound": "kesein", "meaning": "cut" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Мен", "sound": "men", "meaning": "I" },
+        { "word": "пеште", "sound": "peshte", "meaning": "in oven" },
+        { "word": "ет", "sound": "et", "meaning": "meat" },
+        { "word": "даярлаймын", "sound": "dayarlaymyn", "meaning": "prepare" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Иіс", "sound": "is", "meaning": "smell" },
+        { "word": "жақсы", "sound": "zhaqsy", "meaning": "good" },
+        { "word": "және", "sound": "zhane", "meaning": "and" },
+        { "word": "тәтті", "sound": "tetti", "meaning": "sweet" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Отбасымыз", "sound": "otbasymyz", "meaning": "our family" },
+        { "word": "бірге", "sound": "birge", "meaning": "together" },
+        { "word": "жейді", "sound": "zheydi", "meaning": "eats" },
+        { "word": ".", "sound": ".", "meaning": "." }
+      ]
+    },
+    "story6": {
+      "title": "Kazakh Steppe",
+      "content": [
+        { "word": "Қазақ", "sound": "qazaq", "meaning": "Kazakh" },
+        { "word": "даласы", "sound": "dalasy", "meaning": "steppe" },
+        { "word": "кең", "sound": "keng", "meaning": "wide" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Сонда", "sound": "sonda", "meaning": "there" },
+        { "word": "көп", "sound": "kop", "meaning": "many" },
+        { "word": "малдар", "sound": "maldar", "meaning": "animals" },
+        { "word": "бар", "sound": "bar", "meaning": "there is" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Малшылар", "sound": "maldshylar", "meaning": "herders" },
+        { "word": "малды", "sound": "maldy", "meaning": "animals" },
+        { "word": "бағады", "sound": "baghad", "meaning": "herd" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Біз", "sound": "biz", "meaning": "we" },
+        { "word": "шай", "sound": "shay", "meaning": "tea" },
+        { "word": "ішеміз", "sound": "ishemiz", "meaning": "drink" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Қазақ", "sound": "qazaq", "meaning": "Kazakh" },
+        { "word": "даласы", "sound": "dalasy", "meaning": "steppe" },
+        { "word": "әдемі", "sound": "ademi", "meaning": "beautiful" },
+        { "word": ".", "sound": ".", "meaning": "." }
+      ]
+    }
+  }
+}

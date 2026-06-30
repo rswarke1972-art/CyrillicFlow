@@ -1,0 +1,673 @@
+{
+  "language": "Serbian",
+
+  "consonants": [
+    {
+      "full": "А",
+      "sound": "a",
+      "examples": {
+        "full": {
+          "word": "Ам",
+          "sound": "am",
+          "meaning": "uncle"
+        }
+      }
+    },
+    {
+      "full": "Б",
+      "sound": "b",
+      "examples": {
+        "full": {
+          "word": "Брат",
+          "sound": "brat",
+          "meaning": "brother"
+        }
+      }
+    },
+    {
+      "full": "В",
+      "sound": "v",
+      "examples": {
+        "full": {
+          "word": "Вода",
+          "sound": "voda",
+          "meaning": "water"
+        }
+      }
+    },
+    {
+      "full": "Г",
+      "sound": "g",
+      "examples": {
+        "full": {
+          "word": "Град",
+          "sound": "grad",
+          "meaning": "city"
+        }
+      }
+    },
+    {
+      "full": "Д",
+      "sound": "d",
+      "examples": {
+        "full": {
+          "word": "Кућа",
+          "sound": "kuca",
+          "meaning": "house"
+        }
+      }
+    },
+    {
+      "full": "Ђ",
+      "sound": "dj",
+      "examples": {
+        "full": {
+          "word": "Ђак",
+          "sound": "djak",
+          "meaning": "jacket"
+        }
+      }
+    },
+    {
+      "full": "Е",
+      "sound": "e",
+      "examples": {
+        "full": {
+          "word": "Храна",
+          "sound": "hrana",
+          "meaning": "food"
+        }
+      }
+    },
+    {
+      "full": "Ж",
+      "sound": "zh",
+      "examples": {
+        "full": {
+          "word": "Живот",
+          "sound": "zhivot",
+          "meaning": "life"
+        }
+      }
+    },
+    {
+      "full": "З",
+      "sound": "z",
+      "examples": {
+        "full": {
+          "word": "Земља",
+          "sound": "zemlja",
+          "meaning": "earth"
+        }
+      }
+    },
+    {
+      "full": "И",
+      "sound": "i",
+      "examples": {
+        "full": {
+          "word": "Име",
+          "sound": "ime",
+          "meaning": "name"
+        }
+      }
+    },
+    {
+      "full": "Ј",
+      "sound": "j",
+      "examples": {
+        "full": {
+          "word": "Јогурт",
+          "sound": "yogurt",
+          "meaning": "yogurt"
+        }
+      }
+    },
+    {
+      "full": "К",
+      "sound": "k",
+      "examples": {
+        "full": {
+          "word": "Књига",
+          "sound": "knjiga",
+          "meaning": "book"
+        }
+      }
+    },
+    {
+      "full": "Л",
+      "sound": "l",
+      "examples": {
+        "full": {
+          "word": "Месец",
+          "sound": "mesech",
+          "meaning": "moon"
+        }
+      }
+    },
+    {
+      "full": "Љ",
+      "sound": "lj",
+      "examples": {
+        "full": {
+          "word": "Љубав",
+          "sound": "lyubav",
+          "meaning": "love"
+        }
+      }
+    },
+    {
+      "full": "М",
+      "sound": "m",
+      "examples": {
+        "full": {
+          "word": "Мајка",
+          "sound": "majka",
+          "meaning": "mother"
+        }
+      }
+    },
+    {
+      "full": "Н",
+      "sound": "n",
+      "examples": {
+        "full": {
+          "word": "Небо",
+          "sound": "nebo",
+          "meaning": "sky"
+        }
+      }
+    },
+    {
+      "full": "Њ",
+      "sound": "nj",
+      "examples": {
+        "full": {
+          "word": "Њујорк",
+          "sound": "nyuyork",
+          "meaning": "New York"
+        }
+      }
+    },
+    {
+      "full": "О",
+      "sound": "o",
+      "examples": {
+        "full": {
+          "word": "Прозор",
+          "sound": "prozor",
+          "meaning": "window"
+        }
+      }
+    },
+    {
+      "full": "П",
+      "sound": "p",
+      "examples": {
+        "full": {
+          "word": "Тата",
+          "sound": "tata",
+          "meaning": "father"
+        }
+      }
+    },
+    {
+      "full": "Р",
+      "sound": "r",
+      "examples": {
+        "full": {
+          "word": "Рука",
+          "sound": "ruka",
+          "meaning": "hand"
+        }
+      }
+    },
+    {
+      "full": "С",
+      "sound": "s",
+      "examples": {
+        "full": {
+          "word": "Сунце",
+          "sound": "suntse",
+          "meaning": "sun"
+        }
+      }
+    },
+    {
+      "full": "Т",
+      "sound": "t",
+      "examples": {
+        "full": {
+          "word": "Телефон",
+          "sound": "telefon",
+          "meaning": "phone"
+        }
+      }
+    },
+    {
+      "full": "Ћ",
+      "sound": "ch",
+      "examples": {
+        "full": {
+          "word": "Ћаш",
+          "sound": "chash",
+          "meaning": "hour"
+        }
+      }
+    },
+    {
+      "full": "У",
+      "sound": "u",
+      "examples": {
+        "full": {
+          "word": "Улица",
+          "sound": "ulitsa",
+          "meaning": "street"
+        }
+      }
+    },
+    {
+      "full": "Ф",
+      "sound": "f",
+      "examples": {
+        "full": {
+          "word": "Презиме",
+          "sound": "prezime",
+          "meaning": "surname"
+        }
+      }
+    },
+    {
+      "full": "Х",
+      "sound": "kh",
+      "examples": {
+        "full": {
+          "word": "Хлеб",
+          "sound": "khleb",
+          "meaning": "bread"
+        }
+      }
+    },
+    {
+      "full": "Ц",
+      "sound": "ts",
+      "examples": {
+        "full": {
+          "word": "Боја",
+          "sound": "boya",
+          "meaning": "color"
+        }
+      }
+    },
+    {
+      "full": "Ч",
+      "sound": "ch",
+      "examples": {
+        "full": {
+          "word": "Час",
+          "sound": "chas",
+          "meaning": "hour"
+        }
+      }
+    },
+    {
+      "full": "Џ",
+      "sound": "dzh",
+      "examples": {
+        "full": {
+          "word": "Џем",
+          "sound": "dzhem",
+          "meaning": "jam"
+        }
+      }
+    },
+    {
+      "full": "Ш",
+      "sound": "sh",
+      "examples": {
+        "full": {
+          "word": "Школа",
+          "sound": "shkola",
+          "meaning": "school"
+        }
+      }
+    }
+  ],
+
+  "vowelSigns": {
+    "a": "а",
+    "e": "е",
+    "i": "и",
+    "o": "о",
+    "u": "у"
+  },
+
+  "vocabulary": [
+    { "word": "Здраво", "sound": "zdravo", "meaning": "hello" },
+    { "word": "Хвала", "sound": "hvala", "meaning": "thank you" },
+    { "word": "Молим", "sound": "molim", "meaning": "please" },
+    { "word": "Да", "sound": "da", "meaning": "yes" },
+    { "word": "Не", "sound": "ne", "meaning": "no" },
+    { "word": "Ја", "sound": "ja", "meaning": "I" },
+    { "word": "Ти", "sound": "ti", "meaning": "you (informal)" },
+    { "word": "Ви", "sound": "vi", "meaning": "you (formal)" },
+    { "word": "Он", "sound": "on", "meaning": "he" },
+    { "word": "Она", "sound": "ona", "meaning": "she" },
+    { "word": "Дан", "sound": "dan", "meaning": "day" },
+    { "word": "Ноћ", "sound": "noch", "meaning": "night" },
+    { "word": "Пријатељ", "sound": "prijatel", "meaning": "friend" },
+    { "word": "Породица", "sound": "porodica", "meaning": "family" },
+    { "word": "Љубав", "sound": "lyubav", "meaning": "love" },
+    { "word": "Храна", "sound": "hrana", "meaning": "food" },
+    { "word": "Пиће", "sound": "pije", "meaning": "drink" },
+    { "word": "Кућа", "sound": "kuca", "meaning": "house" },
+    { "word": "Град", "sound": "grad", "meaning": "city" },
+    { "word": "Земља", "sound": "zemlja", "meaning": "country" }
+  ],
+
+  "sentences": [
+    {
+      "serbian": "Здраво, како си?",
+      "transliteration": "Zdravo, kako si?",
+      "english": "Hello, how are you?",
+      "words": ["Здраво", "како", "си"]
+    },
+    {
+      "serbian": "Ја учим српски",
+      "transliteration": "Ja uchim srpski",
+      "english": "I am learning Serbian",
+      "words": ["Ја", "учим", "српски"]
+    },
+    {
+      "serbian": "Ја имам пса",
+      "transliteration": "Ja imam psa",
+      "english": "I have a dog",
+      "words": ["Ја", "имам", "пса"]
+    },
+    {
+      "serbian": "Данас је добар дан",
+      "transliteration": "Danas je dobar dan",
+      "english": "Today is a good day",
+      "words": ["Данас", "је", "добар", "дан"]
+    },
+    {
+      "serbian": "Ја волим да једем",
+      "transliteration": "Ja volim da jedem",
+      "english": "I love to eat",
+      "words": ["Ја", "волим", "да", "једем"]
+    },
+    {
+      "serbian": "Где је твоя кућа?",
+      "transliteration": "Gde je tvoja kuca?",
+      "english": "Where is your house?",
+      "words": ["Где", "је", "твоја", "кућа"]
+    },
+    {
+      "serbian": "Моја кућа је велика",
+      "transliteration": "Moja kuca je velika",
+      "english": "My house is big",
+      "words": ["Моја", "кућа", "је", "велика"]
+    },
+    {
+      "serbian": "Ја хоћу да идем кући",
+      "transliteration": "Ja hocu da idem kuci",
+      "english": "I want to go home",
+      "words": ["Ја", "хоћу", "да", "идем", "кући"]
+    },
+    {
+      "serbian": "Вода је хладна",
+      "transliteration": "Voda je hladna",
+      "english": "The water is cold",
+      "words": ["Вода", "је", "хладна"]
+    },
+    {
+      "serbian": "Ја пијем воду",
+      "transliteration": "Ja pijem vodu",
+      "english": "I drink water",
+      "words": ["Ја", "пијем", "воду"]
+    },
+    {
+      "serbian": "Мој пријатељ је добар",
+      "transliteration": "Moj prijatel je dobar",
+      "english": "My friend is good",
+      "words": ["Мој", "пријатељ", "је", "добар"]
+    },
+    {
+      "serbian": "Ми идемо у школу",
+      "transliteration": "Mi idemo u skolu",
+      "english": "We go to school",
+      "words": ["Ми", "идемо", "у", "школу"]
+    },
+    {
+      "serbian": "Књига је занимљива",
+      "transliteration": "Knjiga je zanimljiva",
+      "english": "The book is interesting",
+      "words": ["Књига", "је", "занимљива"]
+    },
+    {
+      "serbian": "Ја читам књигу",
+      "transliteration": "Ja chitam knjigu",
+      "english": "I read a book",
+      "words": ["Ја", "читам", "књигу"]
+    },
+    {
+      "serbian": "Сунце сја",
+      "transliteration": "Suntse sja",
+      "english": "The sun shines",
+      "words": ["Сунце", "сја"]
+    },
+    {
+      "serbian": "Месец је леп",
+      "transliteration": "Mesec je lep",
+      "english": "The moon is beautiful",
+      "words": ["Месец", "је", "леп"]
+    }
+  ],
+
+  "stories": {
+    "story1": {
+      "title": "The Family",
+      "content": [
+        { "word": "Ово", "sound": "ovo", "meaning": "this" },
+        { "word": "је", "sound": "je", "meaning": "is" },
+        { "word": "моја", "sound": "moja", "meaning": "my" },
+        { "word": "породица", "sound": "porodica", "meaning": "family" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Мој", "sound": "moj", "meaning": "my" },
+        { "word": "тата", "sound": "tata", "meaning": "father" },
+        { "word": "ради", "sound": "radi", "meaning": "works" },
+        { "word": "у", "sound": "u", "meaning": "in" },
+        { "word": "канцеларији", "sound": "kancelariji", "meaning": "office" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Мајка", "sound": "majka", "meaning": "mother" },
+        { "word": "кува", "sound": "kuva", "meaning": "cooks" },
+        { "word": "храну", "sound": "hranu", "meaning": "food" },
+        { "word": "у", "sound": "u", "meaning": "in" },
+        { "word": "кухињи", "sound": "kuhinji", "meaning": "kitchen" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Ја", "sound": "ja", "meaning": "I" },
+        { "word": "имам", "sound": "imam", "meaning": "have" },
+        { "word": "брата", "sound": "brata", "meaning": "brother" },
+        { "word": "и", "sound": "i", "meaning": "and" },
+        { "word": "сестру", "sound": "sestru", "meaning": "sister" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Ми", "sound": "mi", "meaning": "we" },
+        { "word": "волимо", "sound": "volimo", "meaning": "love" },
+        { "word": "нашу", "sound": "nashu", "meaning": "our" },
+        { "word": "породицу", "sound": "porodicu", "meaning": "family" },
+        { "word": "много", "sound": "mnogo", "meaning": "very much" },
+        { "word": ".", "sound": ".", "meaning": "." }
+      ]
+    },
+    "story2": {
+      "title": "At the Market",
+      "content": [
+        { "word": "Ја", "sound": "ja", "meaning": "I" },
+        { "word": "идем", "sound": "idem", "meaning": "go" },
+        { "word": "на", "sound": "na", "meaning": "to" },
+        { "word": "пијацу", "sound": "pijacu", "meaning": "market" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Пијац", "sound": "pijac", "meaning": "market" },
+        { "word": "је", "sound": "je", "meaning": "is" },
+        { "word": "пун", "sound": "pun", "meaning": "full" },
+        { "word": "и", "sound": "i", "meaning": "and" },
+        { "word": "заузет", "sound": " zauzet", "meaning": "busy" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Ја", "sound": "ja", "meaning": "I" },
+        { "word": "купујем", "sound": "kupujem", "meaning": "buy" },
+        { "word": "јабуке", "sound": "jabuke", "meaning": "apples" },
+        { "word": "и", "sound": "i", "meaning": "and" },
+        { "word": "хлеб", "sound": "khleb", "meaning": "bread" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Јабуке", "sound": "jabuke", "meaning": "apples" },
+        { "word": "су", "sound": "su", "meaning": "are" },
+        { "word": "зелене", "sound": "zelene", "meaning": "green" },
+        { "word": "и", "sound": "i", "meaning": "and" },
+        { "word": "укусне", "sound": "ukusne", "meaning": "tasty" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Хлеб", "sound": "khleb", "meaning": "bread" },
+        { "word": "је", "sound": "je", "meaning": "is" },
+        { "word": "свеж", "sound": "svezh", "meaning": "fresh" },
+        { "word": "и", "sound": "i", "meaning": "and" },
+        { "word": "топао", "sound": "topao", "meaning": "warm" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Ја", "sound": "ja", "meaning": "I" },
+        { "word": "плаћам", "sound": "placham", "meaning": "pay" },
+        { "word": "новце", "sound": "novce", "meaning": "money" },
+        { "word": "продавцу", "sound": "prodavcu", "meaning": "to seller" },
+        { "word": ".", "sound": ".", "meaning": "." }
+      ]
+    },
+    "story3": {
+      "title": "A Day at School",
+      "content": [
+        { "word": "Ја", "sound": "ja", "meaning": "I" },
+        { "word": "стајем", "sound": "stajem", "meaning": "get up" },
+        { "word": "ујутро", "sound": "ujutro", "meaning": "in morning" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Ја", "sound": "ja", "meaning": "I" },
+        { "word": "идем", "sound": "idem", "meaning": "go" },
+        { "word": "у", "sound": "u", "meaning": "to" },
+        { "word": "школу", "sound": "skolu", "meaning": "school" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Наставник", "sound": "nastavnik", "meaning": "teacher" },
+        { "word": "нас", "sound": "nas", "meaning": "us" },
+        { "word": "учи", "sound": "uchi", "meaning": "teaches" },
+        { "word": "српски", "sound": "srpski", "meaning": "Serbian" },
+        { "word": "језик", "sound": "jezik", "meaning": "language" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Ми", "sound": "mi", "meaning": "we" },
+        { "word": "пишемо", "sound": "pishemo", "meaning": "write" },
+        { "word": "у", "sound": "u", "meaning": "in" },
+        { "word": "свеску", "sound": "svesku", "meaning": "notebook" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Пријатељи", "sound": "prijateli", "meaning": "friends" },
+        { "word": "су", "sound": "su", "meaning": "are" },
+        { "word": "добри", "sound": "dobri", "meaning": "good" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Ми", "sound": "mi", "meaning": "we" },
+        { "word": "играмо", "sound": "igramo", "meaning": "play" },
+        { "word": "на", "sound": "na", "meaning": "on" },
+        { "word": "паузу", "sound": "pauzu", "meaning": "break" },
+        { "word": ".", "sound": ".", "meaning": "." }
+      ]
+    },
+    "story4": {
+      "title": "In the Park",
+      "content": [
+        { "word": "Парк", "sound": "park", "meaning": "park" },
+        { "word": "је", "sound": "je", "meaning": "is" },
+        { "word": "леп", "sound": "lep", "meaning": "beautiful" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Там", "sound": "tam", "meaning": "there" },
+        { "word": "има", "sound": "ima", "meaning": "there is" },
+        { "word": "много", "sound": "mnogo", "meaning": "many" },
+        { "word": "дрве", "sound": "drve", "meaning": "trees" },
+        { "word": "и", "sound": "i", "meaning": "and" },
+        { "word": "цвећи", "sound": "tvechi", "meaning": "flowers" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Ја", "sound": "ja", "meaning": "I" },
+        { "word": "шетам", "sound": "shetam", "meaning": "walk" },
+        { "word": "са", "sound": "sa", "meaning": "with" },
+        { "word": "мим псом", "sound": "mim psom", "meaning": "with my dog" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Пас", "sound": "pas", "meaning": "the dog" },
+        { "word": "трчи", "sound": "trchi", "meaning": "runs" },
+        { "word": "и", "sound": "i", "meaning": "and" },
+        { "word": "скоке", "sound": "skoke", "meaning": "jumps" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Деца", "sound": "deca", "meaning": "children" },
+        { "word": "играју", "sound": "igraju", "meaning": "play" },
+        { "word": "на", "sound": "na", "meaning": "on" },
+        { "word": "трави", "sound": "travi", "meaning": "grass" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Сунце", "sound": "suntse", "meaning": "sun" },
+        { "word": "сја", "sound": "sja", "meaning": "shines" },
+        { "word": "у", "sound": "u", "meaning": "in" },
+        { "word": "небу", "sound": "nebu", "meaning": "sky" },
+        { "word": ".", "sound": ".", "meaning": "." }
+      ]
+    },
+    "story5": {
+      "title": "Cooking Dinner",
+      "content": [
+        { "word": "Ја", "sound": "ja", "meaning": "I" },
+        { "word": "кувам", "sound": "kuvam", "meaning": "cook" },
+        { "word": "вечеру", "sound": "veceru", "meaning": "dinner" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Ја", "sound": "ja", "meaning": "I" },
+        { "word": "сечем", "sound": "sechem", "meaning": "cut" },
+        { "word": "поврће", "sound": "povrche", "meaning": "vegetables" },
+        { "word": "за", "sound": "za", "meaning": "for" },
+        { "word": "салату", "sound": "salatu", "meaning": "salad" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Ја", "sound": "ja", "meaning": "I" },
+        { "word": "спремам", "sound": "spremam", "meaning": "prepare" },
+        { "word": "месо", "sound": "meso", "meaning": "meat" },
+        { "word": "у", "sound": "u", "meaning": "in" },
+        { "word": "рерни", "sound": "rerni", "meaning": "oven" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Мирис", "sound": "miris", "meaning": "smell" },
+        { "word": "је", "sound": "je", "meaning": "is" },
+        { "word": "добар", "sound": "dobr", "meaning": "good" },
+        { "word": "и", "sound": "i", "meaning": "and" },
+        { "word": "сладак", "sound": "sladak", "meaning": "sweet" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Породица", "sound": "porodica", "meaning": "family" },
+        { "word": "једе", "sound": "jede", "meaning": "eats" },
+        { "word": "заједно", "sound": "zajedno", "meaning": "together" },
+        { "word": ".", "sound": ".", "meaning": "." }
+      ]
+    },
+    "story6": {
+      "title": "Serbian Nature",
+      "content": [
+        { "word": "Природа", "sound": "priroda", "meaning": "nature" },
+        { "word": "у", "sound": "u", "meaning": "in" },
+        { "word": "Србији", "sound": "Srbiji", "meaning": "Serbia" },
+        { "word": "је", "sound": "je", "meaning": "is" },
+        { "word": "лепа", "sound": "lepa", "meaning": "beautiful" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Има", "sound": "ima", "meaning": "there is" },
+        { "word": "много", "sound": "mnogo", "meaning": "many" },
+        { "word": "шума", "sound": "shuma", "meaning": "forests" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Деца", "sound": "deca", "meaning": "children" },
+        { "word": "играју", "sound": "igraju", "meaning": "play" },
+        { "word": "на", "sound": "na", "meaning": "on" },
+        { "word": "пољу", "sound": "polju", "meaning": "field" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Ми", "sound": "mi", "meaning": "we" },
+        { "word": "пијемо", "sound": "pijemo", "meaning": "drink" },
+        { "word": "ладан", "sound": "ladan", "meaning": "cold" },
+        { "word": "чај", "sound": "chaj", "meaning": "tea" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Српска", "sound": "Srpska", "meaning": "Serbian" },
+        { "word": "природа", "sound": "priroda", "meaning": "nature" },
+        { "word": "је", "sound": "je", "meaning": "is" },
+        { "word": "чудна", "sound": "chudna", "meaning": "wonderful" },
+        { "word": ".", "sound": ".", "meaning": "." }
+      ]
+    }
+  }
+}

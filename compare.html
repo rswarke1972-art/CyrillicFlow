@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Language Comparison | CyrillicFlow</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Custom Responsive Table Styling */
+    .compare-wrapper {
+      width: 100%;
+      overflow-x: auto;
+      margin: 20px 0;
+      border-radius: 12px;
+      border: 1px solid #334155;
+      background: #1e293b;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    }
+    table.compare-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 14px;
+      min-width: 1200px;
+    }
+    table.compare-table th {
+      background: #0f172a;
+      color: #38bdf8;
+      padding: 14px;
+      border-bottom: 2px solid #334155;
+      font-weight: bold;
+    }
+    table.compare-table td {
+      padding: 14px;
+      border-bottom: 1px solid #334155;
+      color: white;
+      vertical-align: top;
+    }
+    table.compare-table tr:hover {
+      background: rgba(56, 189, 248, 0.05);
+    }
+    .play-btn {
+      width: auto;
+      padding: 4px 8px;
+      font-size: 11px;
+      margin: 4px 0 0 0;
+      background: #334155;
+      color: white;
+      border-radius: 6px;
+    }
+    .play-btn:hover {
+      background: #475569;
+    }
+    .native-script {
+      font-size: 18px;
+      font-weight: 500;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <button class="back-btn" onclick="goBack()">← Back</button>
+    <h2 id="langTitle">Multilingual Comparison</h2>
+  </div>
+
+  <div class="container" style="max-width: 1100px; width: 95%; margin-top: 40px;">
+    <h1>Language Comparison Mode 🌏</h1>
+    <p style="opacity: 0.8; font-size: 14px; margin-bottom: 30px;">
+      Explore the similarities and distinct paths of Cyrillic languages. Scroll horizontally to compare characters, common greetings, and useful phrases side-by-side.
+    </p>
+
+    <!-- CATEGORY SELECT -->
+    <div class="quiz-types" style="display: flex; gap: 8px; justify-content: center; margin-bottom: 30px;">
+      <button id="tab-greetings" onclick="switchTab('greetings')" style="width: auto; padding: 10px 18px; background: #22c55e; color: black;">👋 Greetings</button>
+      <button id="tab-phrases" onclick="switchTab('phrases')" style="width: auto; padding: 10px 18px; background: #1f2937; color: white;">💬 Phrases</button>
+      <button id="tab-vowels" onclick="switchTab('vowels')" style="width: auto; padding: 10px 18px; background: #1f2937; color: white;">🔤 Vowels Comparer</button>
+    </div>
+
+    <!-- COMPARISON TABLE CONTAINER -->
+    <div id="tableContainer">
+      <!-- Injected Dynamically -->
+    </div>
+
+  </div>
+
+  <script src="config.js"></script>
+  <script>
+    // ===== ACTIVE LANGUAGES CONFIG =====
+    const LANGUAGES = [
+      { id: "russian", name: "Russian" },
+      { id: "ukrainian", name: "Ukrainian" },
+      { id: "belarusian", name: "Belarusian" },
+      { id: "mongolian", name: "Mongolian" },
+      { id: "macedonian", name: "Macedonian" },
+      { id: "serbian", name: "Serbian" },
+      { id: "kazakh", name: "Kazakh" },
+      { id: "kyrgyz", name: "Kyrgyz" },
+      { id: "tajik", name: "Tajik" }
+    ];
+
+    // ===== DATA DEFINITIONS WITH ALL 9 LANGUAGES =====
+    const DATA_GREETINGS = [
+      {
+        english: "Hello / Greetings",
+        russian: { text: "Привет", sound: "Privet", lang: "russian" },
+        ukrainian: { text: "Привіт", sound: "Pryvit", lang: "ukrainian" },
+        belarusian: { text: "Прывітанне", sound: "Pryvitannie", lang: "belarusian" },
+        mongolian: { text: "Сайн байна уу", sound: "Sain baina uu", lang: "mongolian" },
+        macedonian: { text: "Здраво", sound: "Zdravo", lang: "macedonian" },
+        serbian: { text: "Здраво", sound: "Zdravo", lang: "serbian" },
+        kazakh: { text: "Салем", sound: "Salem", lang: "kazakh" },
+        kyrgyz: { text: "Салам", sound: "Salam", lang: "kyrgyz" },
+        tajik: { text: "Салом", sound: "Salom", lang: "tajik" }
+      },
+      {
+        english: "Thank You",
+        russian: { text: "Спасибо", sound: "Spasibo", lang: "russian" },
+        ukrainian: { text: "Дякую", sound: "Dyakuyu", lang: "ukrainian" },
+        belarusian: { text: "Дзякуй", sound: "Dzyakuy", lang: "belarusian" },
+        mongolian: { text: "Баярлалаа", sound: "Bayarlalaa", lang: "mongolian" },
+        macedonian: { text: "Благодарам", sound: "Blagodaram", lang: "macedonian" },
+        serbian: { text: "Хвала", sound: "Hvala", lang: "serbian" },
+        kazakh: { text: "Рахмет", sound: "Rakhmet", lang: "kazakh" },
+        kyrgyz: { text: "Рахмат", sound: "Rakhmat", lang: "kyrgyz" },
+        tajik: { text: "Ташаккур", sound: "Tashakkur", lang: "tajik" }
+      },
+      {
+        english: "Welcome",
+        russian: { text: "Добро пожаловать", sound: "Dobro pozhalovat", lang: "russian" },
+        ukrainian: { text: "Ласкаво просимо", sound: "Laskavo prosymo", lang: "ukrainian" },
+        belarusian: { text: "Запрашаем", sound: "Zaprashayem", lang: "belarusian" },
+        mongolian: { text: "Тавтай морилно уу", sound: "Tavtai morilno uu", lang: "mongolian" },
+        macedonian: { text: "Добредојде", sound: "Dobredojde", lang: "macedonian" },
+        serbian: { text: "Добродошли", sound: "Dobrodosli", lang: "serbian" },
+        kazakh: { text: "Қош келдіңіз", sound: "Qosh keldiniz", lang: "kazakh" },
+        kyrgyz: { text: "Кош келиңиз", sound: "Kosh keliniz", lang: "kyrgyz" },
+        tajik: { text: "Хуш омадед", sound: "Khush omaded", lang: "tajik" }
+      },
+      {
+        english: "Please",
+        russian: { text: "Пожалуйста", sound: "Pozhaluysta", lang: "russian" },
+        ukrainian: { text: "Будь ласка", sound: "Bud laska", lang: "ukrainian" },
+        belarusian: { text: "Калі ласка", sound: "Kali laska", lang: "belarusian" },
+        mongolian: { text: "Анхааралтай", sound: " Ankhaarlatai", lang: "mongolian" },
+        macedonian: { text: "Ве молам", sound: "Ve molam", lang: "macedonian" },
+        serbian: { text: "Молим вас", sound: "Molim vas", lang: "serbian" },
+        kazakh: { text: "Өтінемін", sound: "Otinenmin", lang: "kazakh" },
+        kyrgyz: { text: "Суранам", sound: "Suranam", lang: "kyrgyz" },
+        tajik: { text: "Лутфан", sound: "Lutfan", lang: "tajik" }
+      }
+    ];
+
+    const DATA_PHRASES = [
+      {
+        english: "How are you?",
+        russian: { text: "Как дела?", sound: "Kak dela?", lang: "russian" },
+        ukrainian: { text: "Як справи?", sound: "Yak spravy?", lang: "ukrainian" },
+        belarusian: { text: "Як справы?", sound: "Yak spravy?", lang: "belarusian" },
+        mongolian: { text: "Яаж байна вэ?", sound: "Yazh baina ve?", lang: "mongolian" },
+        macedonian: { text: "Како си?", sound: "Kako si?", lang: "macedonian" },
+        serbian: { text: "Како си?", sound: "Kako si?", lang: "serbian" },
+        kazakh: { text: "Қалайсың?", sound: "Qalaysyng?", lang: "kazakh" },
+        kyrgyz: { text: "Кандайсың?", sound: "Kandaysyng?", lang: "kyrgyz" },
+        tajik: { text: "Чӣ ҳолат?", sound: "Chi holat?", lang: "tajik" }
+      },
+      {
+        english: "I am fine",
+        russian: { text: "Я в порядке", sound: "Ya v poryadke", lang: "russian" },
+        ukrainian: { text: "Я в порядку", sound: "Ya v poryadku", lang: "ukrainian" },
+        belarusian: { text: "Я ў парадку", sound: "Ya u poryadku", lang: "belarusian" },
+        mongolian: { text: "Би сайн байна", sound: "Bi sain baina", lang: "mongolian" },
+        macedonian: { text: "Сум добро", sound: "Sum dobro", lang: "macedonian" },
+        serbian: { text: "Добро сам", sound: "Dobro sam", lang: "serbian" },
+        kazakh: { text: "Жақсынмын", sound: "Zhaksynmyn", lang: "kazakh" },
+        kyrgyz: { text: "Жакшымын", sound: "Zhakshymyn", lang: "kyrgyz" },
+        tajik: { text: "Ман хуб аст", sound: "Man khub ast", lang: "tajik" }
+      },
+      {
+        english: "What is your name?",
+        russian: { text: "Как тебя зовут?", sound: "Kak tebya zovut?", lang: "russian" },
+        ukrainian: { text: "Як тебе звати?", sound: "Yak tebe zvaty?", lang: "ukrainian" },
+        belarusian: { text: "Як цябе клічуць?", sound: "Yak tsyabe klichyts?", lang: "belarusian" },
+        mongolian: { text: "Чиний нэрийг хэн гэдэг вэ?", sound: "Chinii neriig khen gedeg ve?", lang: "mongolian" },
+        macedonian: { text: "Како ти е името?", sound: "Kako ti e imeto?", lang: "macedonian" },
+        serbian: { text: "Како ти је име?", sound: "Kako ti je ime?", lang: "serbian" },
+        kazakh: { text: "Атың кім?", sound: "Ating kim?", lang: "kazakh" },
+        kyrgyz: { text: "Атың ким?", sound: "Ating kim?", lang: "kyrgyz" },
+        tajik: { text: "Номи чӣ аст?", sound: "Nomi chi ast?", lang: "tajik" }
+      }
+    ];
+
+    const DATA_VOWELS = [
+      {
+        english: "A [a]",
+        russian: { text: "А", sound: "a", lang: "russian" },
+        ukrainian: { text: "А", sound: "a", lang: "ukrainian" },
+        belarusian: { text: "А", sound: "a", lang: "belarusian" },
+        mongolian: { text: "А", sound: "a", lang: "mongolian" },
+        macedonian: { text: "А", sound: "a", lang: "macedonian" },
+        serbian: { text: "А", sound: "a", lang: "serbian" },
+        kazakh: { text: "А", sound: "a", lang: "kazakh" },
+        kyrgyz: { text: "А", sound: "a", lang: "kyrgyz" },
+        tajik: { text: "А", sound: "a", lang: "tajik" }
+      },
+      {
+        english: "E [e]",
+        russian: { text: "Е", sound: "ye", lang: "russian" },
+        ukrainian: { text: "Е", sound: "ye", lang: "ukrainian" },
+        belarusian: { text: "Е", sound: "ye", lang: "belarusian" },
+        mongolian: { text: "Е", sound: "e", lang: "mongolian" },
+        macedonian: { text: "Е", sound: "e", lang: "macedonian" },
+        serbian: { text: "Е", sound: "e", lang: "serbian" },
+        kazakh: { text: "Е", sound: "e", lang: "kazakh" },
+        kyrgyz: { text: "Е", sound: "e", lang: "kyrgyz" },
+        tajik: { text: "Е", sound: "e", lang: "tajik" }
+      },
+      {
+        english: "I [i]",
+        russian: { text: "И", sound: "i", lang: "russian" },
+        ukrainian: { text: "І", sound: "i", lang: "ukrainian" },
+        belarusian: { text: "І", sound: "i", lang: "belarusian" },
+        mongolian: { text: "И", sound: "i", lang: "mongolian" },
+        macedonian: { text: "И", sound: "i", lang: "macedonian" },
+        serbian: { text: "И", sound: "i", lang: "serbian" },
+        kazakh: { text: "І", sound: "i", lang: "kazakh" },
+        kyrgyz: { text: "И", sound: "i", lang: "kyrgyz" },
+        tajik: { text: "И", sound: "i", lang: "tajik" }
+      }
+    ];
+
+    // ===== TAB NAVIGATION =====
+    function switchTab(tab) {
+      const tabs = ["greetings", "phrases", "vowels"];
+      tabs.forEach(t => {
+        const btn = document.getElementById("tab-" + t);
+        if (btn) {
+          if (t === tab) {
+            btn.style.background = "#22c55e";
+            btn.style.color = "black";
+          } else {
+            btn.style.background = "#1f2937";
+            btn.style.color = "white";
+          }
+        }
+      });
+
+      let sourceData = [];
+      if (tab === "greetings") sourceData = DATA_GREETINGS;
+      else if (tab === "phrases") sourceData = DATA_PHRASES;
+      else sourceData = DATA_VOWELS;
+
+      renderComparisonTable(sourceData);
+    }
+
+    // ===== RENDER COMPARISON TABLE =====
+    function renderComparisonTable(dataset) {
+      const container = document.getElementById("tableContainer");
+      container.innerHTML = "";
+
+      const wrapper = document.createElement("div");
+      wrapper.className = "compare-wrapper";
+
+      let html = `
+        <table class="compare-table">
+          <thead>
+            <tr>
+              <th>English</th>
+              ${LANGUAGES.map(l => `<th>${l.name}</th>`).join('')}
+            </tr>
+          </thead>
+          <tbody>
+      `;
+
+      dataset.forEach(row => {
+        html += `
+          <tr>
+            <td style="font-weight: bold; color: #38bdf8; position: sticky; left: 0; background: #1e293b; z-index: 10;">${row.english}</td>
+            ${LANGUAGES.map(l => renderCell(row[l.id])).join('')}
+          </tr>
+        `;
+      });
+
+      html += `
+          </tbody>
+        </table>
+      `;
+
+      wrapper.innerHTML = html;
+      container.appendChild(wrapper);
+    }
+
+    function renderCell(langObj) {
+      if (!langObj) return `<td>-</td>`;
+      const textToSpeak = langObj.text;
+      const langName = langObj.lang;
+
+      return `
+        <td>
+          <div style="display:flex; flex-direction:column; gap:4px;">
+            <span class="native-script">${langObj.text}</span>
+            <span style="font-size: 11px; opacity:0.7;">${langObj.sound}</span>
+            <button class="play-btn" onclick="playComparisonAudio('${textToSpeak}', '${langName}')">🔊 Hear</button>
+          </div>
+        </td>
+      `;
+    }
+
+    // ===== SPEAK COMPARISON AUDIO =====
+    function playComparisonAudio(text, lang) {
+      const utterance = new SpeechSynthesisUtterance(text);
+      const langMap = {
+        russian: "ru-RU",
+        ukrainian: "uk-UA",
+        belarusian: "be-BY",
+        mongolian: "mn-MN",
+        macedonian: "mk-MK",
+        serbian: "sr-RS",
+        kazakh: "kk-KZ",
+        kyrgyz: "ky-KG",
+        tajik: "tg-TJ"
+      };
+
+      utterance.lang = langMap[lang] || "ru-RU";
+
+      if (typeof speechSynthesis !== "undefined") {
+        const voices = speechSynthesis.getVoices();
+        const matchedVoice = voices.find(v => v.lang.toLowerCase().includes(utterance.lang.toLowerCase()));
+        if (matchedVoice) {
+          utterance.voice = matchedVoice;
+        }
+      }
+
+      speechSynthesis.speak(utterance);
+    }
+
+    // Default Load Tab
+    window.addEventListener("load", () => {
+      switchTab("greetings");
+    });
+
+    function goBack() {
+      window.location.href = "index.html";
+    }
+  </script>
+</body>
+</html>

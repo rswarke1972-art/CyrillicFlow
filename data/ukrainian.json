@@ -1,0 +1,706 @@
+{
+  "language": "Ukrainian",
+
+  "consonants": [
+    {
+      "full": "А",
+      "sound": "a",
+      "examples": {
+        "full": {
+          "word": "Ам",
+          "sound": "am",
+          "meaning": "uncle"
+        }
+      }
+    },
+    {
+      "full": "Б",
+      "sound": "b",
+      "examples": {
+        "full": {
+          "word": "Брат",
+          "sound": "brat",
+          "meaning": "brother"
+        }
+      }
+    },
+    {
+      "full": "В",
+      "sound": "v",
+      "examples": {
+        "full": {
+          "word": "Вода",
+          "sound": "voda",
+          "meaning": "water"
+        }
+      }
+    },
+    {
+      "full": "Г",
+      "sound": "h",
+      "examples": {
+        "full": {
+          "word": "Город",
+          "sound": "horod",
+          "meaning": "city"
+        }
+      }
+    },
+    {
+      "full": "Ґ",
+      "sound": "g",
+      "examples": {
+        "full": {
+          "word": "Ґудзик",
+          "sound": "gudzyk",
+          "meaning": "button"
+        }
+      }
+    },
+    {
+      "full": "Д",
+      "sound": "d",
+      "examples": {
+        "full": {
+          "word": "Дім",
+          "sound": "dim",
+          "meaning": "house"
+        }
+      }
+    },
+    {
+      "full": "Е",
+      "sound": "ye",
+      "examples": {
+        "full": {
+          "word": "Їжа",
+          "sound": "yizha",
+          "meaning": "food"
+        }
+      }
+    },
+    {
+      "full": "Є",
+      "sound": "ye",
+      "examples": {
+        "full": {
+          "word": "Єнот",
+          "sound": "yenot",
+          "meaning": "raccoon"
+        }
+      }
+    },
+    {
+      "full": "Ж",
+      "sound": "zh",
+      "examples": {
+        "full": {
+          "word": "Життя",
+          "sound": "zhyttya",
+          "meaning": "life"
+        }
+      }
+    },
+    {
+      "full": "З",
+      "sound": "z",
+      "examples": {
+        "full": {
+          "word": "Земля",
+          "sound": "zemlya",
+          "meaning": "earth"
+        }
+      }
+    },
+    {
+      "full": "И",
+      "sound": "y",
+      "examples": {
+        "full": {
+          "word": "Ім'я",
+          "sound": "imya",
+          "meaning": "name"
+        }
+      }
+    },
+    {
+      "full": "І",
+      "sound": "i",
+      "examples": {
+        "full": {
+          "word": "Історія",
+          "sound": "istoriya",
+          "meaning": "history"
+        }
+      }
+    },
+    {
+      "full": "Ї",
+      "sound": "yi",
+      "examples": {
+        "full": {
+          "word": "Їжа",
+          "sound": "yizha",
+          "meaning": "food"
+        }
+      }
+    },
+    {
+      "full": "Й",
+      "sound": "y",
+      "examples": {
+        "full": {
+          "word": "Йогурт",
+          "sound": "yohurt",
+          "meaning": "yogurt"
+        }
+      }
+    },
+    {
+      "full": "К",
+      "sound": "k",
+      "examples": {
+        "full": {
+          "word": "Книга",
+          "sound": "kniga",
+          "meaning": "book"
+        }
+      }
+    },
+    {
+      "full": "Л",
+      "sound": "l",
+      "examples": {
+        "full": {
+          "word": "Луна",
+          "sound": "luna",
+          "meaning": "moon"
+        }
+      }
+    },
+    {
+      "full": "М",
+      "sound": "m",
+      "examples": {
+        "full": {
+          "word": "Мама",
+          "sound": "mama",
+          "meaning": "mother"
+        }
+      }
+    },
+    {
+      "full": "Н",
+      "sound": "n",
+      "examples": {
+        "full": {
+          "word": "Небо",
+          "sound": "nebo",
+          "meaning": "sky"
+        }
+      }
+    },
+    {
+      "full": "О",
+      "sound": "o",
+      "examples": {
+        "full": {
+          "word": "Вікно",
+          "sound": "vikno",
+          "meaning": "window"
+        }
+      }
+    },
+    {
+      "full": "П",
+      "sound": "p",
+      "examples": {
+        "full": {
+          "word": "Папа",
+          "sound": "papa",
+          "meaning": "father"
+        }
+      }
+    },
+    {
+      "full": "Р",
+      "sound": "r",
+      "examples": {
+        "full": {
+          "word": "Рука",
+          "sound": "ruka",
+          "meaning": "hand"
+        }
+      }
+    },
+    {
+      "full": "С",
+      "sound": "s",
+      "examples": {
+        "full": {
+          "word": "Сонце",
+          "sound": "sontse",
+          "meaning": "sun"
+        }
+      }
+    },
+    {
+      "full": "Т",
+      "sound": "t",
+      "examples": {
+        "full": {
+          "word": "Телефон",
+          "sound": "telefon",
+          "meaning": "phone"
+        }
+      }
+    },
+    {
+      "full": "У",
+      "sound": "u",
+      "examples": {
+        "full": {
+          "word": "Вулиця",
+          "sound": "vulytsya",
+          "meaning": "street"
+        }
+      }
+    },
+    {
+      "full": "Ф",
+      "sound": "f",
+      "examples": {
+        "full": {
+          "word": "Фамілія",
+          "sound": "familiya",
+          "meaning": "surname"
+        }
+      }
+    },
+    {
+      "full": "Х",
+      "sound": "kh",
+      "examples": {
+        "full": {
+          "word": "Хліб",
+          "sound": "khlib",
+          "meaning": "bread"
+        }
+      }
+    },
+    {
+      "full": "Ц",
+      "sound": "ts",
+      "examples": {
+        "full": {
+          "word": "Колір",
+          "sound": "kolir",
+          "meaning": "color"
+        }
+      }
+    },
+    {
+      "full": "Ч",
+      "sound": "ch",
+      "examples": {
+        "full": {
+          "word": "Час",
+          "sound": "chas",
+          "meaning": "hour"
+        }
+      }
+    },
+    {
+      "full": "Ш",
+      "sound": "sh",
+      "examples": {
+        "full": {
+          "word": "Школа",
+          "sound": "shkola",
+          "meaning": "school"
+        }
+      }
+    },
+    {
+      "full": "Щ",
+      "sound": "shch",
+      "examples": {
+        "full": {
+          "word": "Щука",
+          "sound": "shchuka",
+          "meaning": "pike"
+        }
+      }
+    },
+    {
+      "full": "Ь",
+      "sound": "soft sign",
+      "examples": {
+        "full": {
+          "word": "Мати",
+          "sound": "mati",
+          "meaning": "mother"
+        }
+      }
+    },
+    {
+      "full": "Ю",
+      "sound": "yu",
+      "examples": {
+        "full": {
+          "word": "Південь",
+          "sound": "pivden",
+          "meaning": "south"
+        }
+      }
+    },
+    {
+      "full": "Я",
+      "sound": "ya",
+      "examples": {
+        "full": {
+          "word": "Яблуко",
+          "sound": "yabluko",
+          "meaning": "apple"
+        }
+      }
+    }
+  ],
+
+  "vowelSigns": {
+    "a": "а",
+    "e": "е",
+    "i": "і",
+    "o": "о",
+    "u": "у",
+    "y": "и",
+    "ye": "є",
+    "yi": "ї",
+    "yu": "ю",
+    "ya": "я"
+  },
+
+  "vocabulary": [
+    { "word": "Привіт", "sound": "pryvit", "meaning": "hello" },
+    { "word": "Дякую", "sound": "dyakuyu", "meaning": "thank you" },
+    { "word": "Будь ласка", "sound": "bud laska", "meaning": "please" },
+    { "word": "Так", "sound": "tak", "meaning": "yes" },
+    { "word": "Ні", "sound": "ni", "meaning": "no" },
+    { "word": "Я", "sound": "ya", "meaning": "I" },
+    { "word": "Ти", "sound": "ty", "meaning": "you (informal)" },
+    { "word": "Ви", "sound": "vy", "meaning": "you (formal)" },
+    { "word": "Він", "sound": "vin", "meaning": "he" },
+    { "word": "Вона", "sound": "vona", "meaning": "she" },
+    { "word": "День", "sound": "den", "meaning": "day" },
+    { "word": "Ніч", "sound": "nich", "meaning": "night" },
+    { "word": "Друг", "sound": "druh", "meaning": "friend" },
+    { "word": "Родина", "sound": "rodyna", "meaning": "family" },
+    { "word": "Любов", "sound": "lyubov", "meaning": "love" },
+    { "word": "Їжа", "sound": "yizha", "meaning": "food" },
+    { "word": "Напій", "sound": "napiy", "meaning": "drink" },
+    { "word": "Дім", "sound": "dim", "meaning": "house" },
+    { "word": "Місто", "sound": "misto", "meaning": "city" },
+    { "word": "Країна", "sound": "krayina", "meaning": "country" }
+  ],
+
+  "sentences": [
+    {
+      "ukrainian": "Привіт, як справи?",
+      "transliteration": "Pryvit, yak spravy?",
+      "english": "Hello, how are you?",
+      "words": ["Привіт", "як", "справи"]
+    },
+    {
+      "ukrainian": "Я вчу українську мову",
+      "transliteration": "Ya vchu ukrayinsku movu",
+      "english": "I am learning Ukrainian",
+      "words": ["Я", "вчу", "українську", "мову"]
+    },
+    {
+      "ukrainian": "У мене є собака",
+      "transliteration": "U mene ye sobaka",
+      "english": "I have a dog",
+      "words": ["У", "мене", "є", "собака"]
+    },
+    {
+      "ukrainian": "Сьогодні гарний день",
+      "transliteration": "Sohodni garnyy den",
+      "english": "Today is a good day",
+      "words": ["Сьогодні", "гарний", "день"]
+    },
+    {
+      "ukrainian": "Я люблю їсти",
+      "transliteration": "Ya lyublyu yisty",
+      "english": "I love to eat",
+      "words": ["Я", "люблю", "їсти"]
+    },
+    {
+      "ukrainian": "Де твій дім?",
+      "transliteration": "De tviy dim?",
+      "english": "Where is your house?",
+      "words": ["Де", "твій", "дім"]
+    },
+    {
+      "ukrainian": "Мій дім великий",
+      "transliteration": "Miy dim velykyy",
+      "english": "My house is big",
+      "words": ["Мій", "дім", "великий"]
+    },
+    {
+      "ukrainian": "Я хочу йти додому",
+      "transliteration": "Ya khochu yty dodomu",
+      "english": "I want to go home",
+      "words": ["Я", "хочу", "йти", "додому"]
+    },
+    {
+      "ukrainian": "Вода холодна",
+      "transliteration": "Voda kholodna",
+      "english": "The water is cold",
+      "words": ["Вода", "холодна"]
+    },
+    {
+      "ukrainian": "Я п'ю воду",
+      "transliteration": "Ya pyu vodu",
+      "english": "I drink water",
+      "words": ["Я", "п'ю", "воду"]
+    },
+    {
+      "ukrainian": "Мій друг хороший",
+      "transliteration": "Miy drukh khoroshyy",
+      "english": "My friend is good",
+      "words": ["Мій", "друг", "хороший"]
+    },
+    {
+      "ukrainian": "Ми йдемо до школи",
+      "transliteration": "My yidemo do shkoly",
+      "english": "We go to school",
+      "words": ["Ми", "йдемо", "до", "школи"]
+    },
+    {
+      "ukrainian": "Книга цікава",
+      "transliteration": "Kniga tsikava",
+      "english": "The book is interesting",
+      "words": ["Книга", "цікава"]
+    },
+    {
+      "ukrainian": "Я читаю книгу",
+      "transliteration": "Ya chytayu knyhu",
+      "english": "I read a book",
+      "words": ["Я", "читаю", "книгу"]
+    },
+    {
+      "ukrainian": "Сонце світить",
+      "transliteration": "Sontse svityt",
+      "english": "The sun shines",
+      "words": ["Сонце", "світить"]
+    },
+    {
+      "ukrainian": "Місяць красивий",
+      "transliteration": "Misyats krasyy",
+      "english": "The moon is beautiful",
+      "words": ["Місяць", "красивий"]
+    }
+  ],
+
+  "stories": {
+    "story1": {
+      "title": "The Family",
+      "content": [
+        { "word": "Це", "sound": "tse", "meaning": "this" },
+        { "word": "моя", "sound": "moya", "meaning": "my" },
+        { "word": "родина", "sound": "rodyna", "meaning": "family" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Мій", "sound": "miy", "meaning": "my" },
+        { "word": "тато", "sound": "tato", "meaning": "father" },
+        { "word": "працює", "sound": "pratsyuye", "meaning": "works" },
+        { "word": "в", "sound": "v", "meaning": "in" },
+        { "word": "офісі", "sound": "ofisi", "meaning": "office" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Моя", "sound": "moya", "meaning": "my" },
+        { "word": "мама", "sound": "mama", "meaning": "mother" },
+        { "word": "готує", "sound": "gotuye", "meaning": "cooks" },
+        { "word": "їжу", "sound": "yizhu", "meaning": "food" },
+        { "word": "на", "sound": "na", "meaning": "on" },
+        { "word": "кухні", "sound": "kukhni", "meaning": "kitchen" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "У", "sound": "u", "meaning": "I have" },
+        { "word": "мене", "sound": "mene", "meaning": "me" },
+        { "word": "є", "sound": "ye", "meaning": "there is" },
+        { "word": "брат", "sound": "brat", "meaning": "brother" },
+        { "word": "і", "sound": "i", "meaning": "and" },
+        { "word": "сестра", "sound": "sestra", "meaning": "sister" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Ми", "sound": "my", "meaning": "we" },
+        { "word": "любимо", "sound": "lyubymo", "meaning": "love" },
+        { "word": "нашу", "sound": "nashu", "meaning": "our" },
+        { "word": "родину", "sound": "rodynu", "meaning": "family" },
+        { "word": "дуже", "sound": "duzhe", "meaning": "very" },
+        { "word": "сильно", "sound": "sylno", "meaning": "much" },
+        { "word": ".", "sound": ".", "meaning": "." }
+      ]
+    },
+    "story2": {
+      "title": "At the Market",
+      "content": [
+        { "word": "Я", "sound": "ya", "meaning": "I" },
+        { "word": "іду", "sound": "idu", "meaning": "go" },
+        { "word": "на", "sound": "na", "meaning": "to" },
+        { "word": "ринок", "sound": "rynok", "meaning": "market" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Ринок", "sound": "rynok", "meaning": "market" },
+        { "word": "повний", "sound": "povnyy", "meaning": "full" },
+        { "word": "і", "sound": "i", "meaning": "and" },
+        { "word": "зайнятий", "sound": "zaynyatyy", "meaning": "busy" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Я", "sound": "ya", "meaning": "I" },
+        { "word": "купую", "sound": "kupuyu", "meaning": "buy" },
+        { "word": "яблука", "sound": "yabluka", "meaning": "apples" },
+        { "word": "і", "sound": "i", "meaning": "and" },
+        { "word": "хліб", "sound": "khlib", "meaning": "bread" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Яблука", "sound": "yabluka", "meaning": "apples" },
+        { "word": "зелені", "sound": "zeleni", "meaning": "green" },
+        { "word": "і", "sound": "i", "meaning": "and" },
+        { "word": "смачні", "sound": "smachni", "meaning": "tasty" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Хліб", "sound": "khlib", "meaning": "bread" },
+        { "word": "свіжий", "sound": "svizhiy", "meaning": "fresh" },
+        { "word": "і", "sound": "i", "meaning": "and" },
+        { "word": "теплий", "sound": "teplyy", "meaning": "warm" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Я", "sound": "ya", "meaning": "I" },
+        { "word": "плачую", "sound": "plachuyu", "meaning": "pay" },
+        { "word": "гроші", "sound": "hroshi", "meaning": "money" },
+        { "word": "продавцю", "sound": "prodavtsu", "meaning": "to seller" },
+        { "word": ".", "sound": ".", "meaning": "." }
+      ]
+    },
+    "story3": {
+      "title": "A Day at School",
+      "content": [
+        { "word": "Я", "sound": "ya", "meaning": "I" },
+        { "word": "встаю", "sound": "vstayu", "meaning": "get up" },
+        { "word": "вранці", "sound": "vrantsi", "meaning": "in morning" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Я", "sound": "ya", "meaning": "I" },
+        { "word": "іду", "sound": "idu", "meaning": "go" },
+        { "word": "до", "sound": "do", "meaning": "to" },
+        { "word": "школи", "sound": "shkoly", "meaning": "school" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Вчитель", "sound": "vchytel", "meaning": "teacher" },
+        { "word": "вчить", "sound": "vchyt", "meaning": "teaches" },
+        { "word": "нас", "sound": "nas", "meaning": "us" },
+        { "word": "українській", "sound": "ukrayinskiy", "meaning": "Ukrainian" },
+        { "word": "мові", "sound": "movi", "meaning": "language" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Ми", "sound": "my", "meaning": "we" },
+        { "word": "пишемо", "sound": "pishemo", "meaning": "write" },
+        { "word": "в", "sound": "v", "meaning": "in" },
+        { "word": "зошиті", "sound": "zoshiti", "meaning": "notebook" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Друзі", "sound": "druzi", "meaning": "friends" },
+        { "word": "мої", "sound": "moyi", "meaning": "my" },
+        { "word": "хороші", "sound": "khoroshi", "meaning": "good" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Ми", "sound": "my", "meaning": "we" },
+        { "word": "граємо", "sound": "grayemo", "meaning": "play" },
+        { "word": "на", "sound": "na", "meaning": "on" },
+        { "word": "перерві", "sound": "perevi", "meaning": "break" },
+        { "word": ".", "sound": ".", "meaning": "." }
+      ]
+    },
+    "story4": {
+      "title": "In the Park",
+      "content": [
+        { "word": "Парк", "sound": "park", "meaning": "park" },
+        { "word": "красивий", "sound": "krasyy", "meaning": "beautiful" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Там", "sound": "tam", "meaning": "there" },
+        { "word": "багато", "sound": "bahato", "meaning": "many" },
+        { "word": "дерев", "sound": "derev", "meaning": "trees" },
+        { "word": "і", "sound": "i", "meaning": "and" },
+        { "word": "квітів", "sound": "kvtiv", "meaning": "flowers" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Я", "sound": "ya", "meaning": "I" },
+        { "word": "гуляю", "sound": "hulyayu", "meaning": "walk" },
+        { "word": "з", "sound": "z", "meaning": "with" },
+        { "word": "моєю", "sound": "moyeyu", "meaning": "my" },
+        { "word": "собакою", "sound": "sobakoyu", "meaning": "dog" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Собака", "sound": "sobaka", "meaning": "dog" },
+        { "word": "бігає", "sound": "bihaye", "meaning": "runs" },
+        { "word": "і", "sound": "i", "meaning": "and" },
+        { "word": "стрибає", "sound": "strybaye", "meaning": "jumps" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Діти", "sound": "dity", "meaning": "children" },
+        { "word": "грають", "sound": "grayut", "meaning": "play" },
+        { "word": "на", "sound": "na", "meaning": "on" },
+        { "word": "траві", "sound": "travi", "meaning": "grass" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Сонце", "sound": "sontse", "meaning": "sun" },
+        { "word": "світить", "sound": "svityt", "meaning": "shines" },
+        { "word": "в", "sound": "v", "meaning": "in" },
+        { "word": "небі", "sound": "nebi", "meaning": "sky" },
+        { "word": ".", "sound": ".", "meaning": "." }
+      ]
+    },
+    "story5": {
+      "title": "Cooking Dinner",
+      "content": [
+        { "word": "Я", "sound": "ya", "meaning": "I" },
+        { "word": "готую", "sound": "hotuyu", "meaning": "cook" },
+        { "word": "вечерю", "sound": "vecheryu", "meaning": "dinner" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Я", "sound": "ya", "meaning": "I" },
+        { "word": "ріжу", "sound": "rizhu", "meaning": "cut" },
+        { "word": "овочі", "sound": "ovochi", "meaning": "vegetables" },
+        { "word": "для", "sound": "dlya", "meaning": "for" },
+        { "word": "салату", "sound": "salatu", "meaning": "salad" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Я", "sound": "ya", "meaning": "I" },
+        { "word": "готую", "sound": "hotuyu", "meaning": "prepare" },
+        { "word": "м'ясо", "sound": "myaso", "meaning": "meat" },
+        { "word": "в", "sound": "v", "meaning": "in" },
+        { "word": "духовці", "sound": "dukhovtsi", "meaning": "oven" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Запах", "sound": "zapakh", "meaning": "smell" },
+        { "word": "хороший", "sound": "khoroshyy", "meaning": "good" },
+        { "word": "і", "sound": "i", "meaning": "and" },
+        { "word": "солодкий", "sound": "solodkyy", "meaning": "sweet" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Родина", "sound": "rodyna", "meaning": "family" },
+        { "word": "їсть", "sound": "yist", "meaning": "eats" },
+        { "word": "разом", "sound": "razom", "meaning": "together" },
+        { "word": ".", "sound": ".", "meaning": "." }
+      ]
+    },
+    "story6": {
+      "title": "Ukrainian Spring",
+      "content": [
+        { "word": "Весна", "sound": "vesna", "meaning": "spring" },
+        { "word": "в", "sound": "v", "meaning": "in" },
+        { "word": "Україні", "sound": "Ukrayini", "meaning": "Ukraine" },
+        { "word": "красива", "sound": "krasyva", "meaning": "beautiful" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Цвіте", "sound": "tsvite", "meaning": "blooms" },
+        { "word": "багато", "sound": "bahato", "meaning": "many" },
+        { "word": "квітів", "sound": "kvtiv", "meaning": "flowers" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Діти", "sound": "dity", "meaning": "children" },
+        { "word": "грають", "sound": "grayut", "meaning": "play" },
+        { "word": "на", "sound": "na", "meaning": "on" },
+        { "word": "вулиці", "sound": "vulytsi", "meaning": "street" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Ми", "sound": "my", "meaning": "we" },
+        { "word": "п'ємо", "sound": "pyemo", "meaning": "drink" },
+        { "word": "гарячий", "sound": "harchyy", "meaning": "hot" },
+        { "word": "чай", "sound": "chay", "meaning": "tea" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Українська", "sound": "Ukrayinska", "meaning": "Ukrainian" },
+        { "word": "весна", "sound": "vesna", "meaning": "spring" },
+        { "word": "чудова", "sound": "chudova", "meaning": "wonderful" },
+        { "word": ".", "sound": ".", "meaning": "." }
+      ]
+    }
+  }
+}

@@ -1,0 +1,730 @@
+{
+  "language": "Tajik",
+
+  "consonants": [
+    {
+      "full": "А",
+      "sound": "a",
+      "examples": {
+        "full": {
+          "word": "Амак",
+          "sound": "amak",
+          "meaning": "uncle"
+        }
+      }
+    },
+    {
+      "full": "Б",
+      "sound": "b",
+      "examples": {
+        "full": {
+          "word": "Бародар",
+          "sound": "barodar",
+          "meaning": "brother"
+        }
+      }
+    },
+    {
+      "full": "В",
+      "sound": "v",
+      "examples": {
+        "full": {
+          "word": "Об",
+          "sound": "ob",
+          "meaning": "water"
+        }
+      }
+    },
+    {
+      "full": "Г",
+      "sound": "g",
+      "examples": {
+        "full": {
+          "word": "Шаҳр",
+          "sound": "shakhr",
+          "meaning": "city"
+        }
+      }
+    },
+    {
+      "full": "Ғ",
+      "sound": "gh",
+      "examples": {
+        "full": {
+          "word": "Ғалам",
+          "sound": "ghalam",
+          "meaning": "world"
+        }
+      }
+    },
+    {
+      "full": "Д",
+      "sound": "d",
+      "examples": {
+        "full": {
+          "word": "Хона",
+          "sound": "khona",
+          "meaning": "house"
+        }
+      }
+    },
+    {
+      "full": "Е",
+      "sound": "ye",
+      "examples": {
+        "full": {
+          "word": "Таъом",
+          "sound": "taom",
+          "meaning": "food"
+        }
+      }
+    },
+    {
+      "full": "Ё",
+      "sound": "yo",
+      "examples": {
+        "full": {
+          "word": "Ёл",
+          "sound": "yol",
+          "meaning": "road"
+        }
+      }
+    },
+    {
+      "full": "Ж",
+      "sound": "zh",
+      "examples": {
+        "full": {
+          "word": "Ҳаёт",
+          "sound": "hayot",
+          "meaning": "life"
+        }
+      }
+    },
+    {
+      "full": "З",
+      "sound": "z",
+      "examples": {
+        "full": {
+          "word": "Замин",
+          "sound": "zamin",
+          "meaning": "earth"
+        }
+      }
+    },
+    {
+      "full": "И",
+      "sound": "i",
+      "examples": {
+        "full": {
+          "word": "Ном",
+          "sound": "nom",
+          "meaning": "name"
+        }
+      }
+    },
+    {
+      "full": "Й",
+      "sound": "y",
+      "examples": {
+        "full": {
+          "word": "Йогурт",
+          "sound": "yogurt",
+          "meaning": "yogurt"
+        }
+      }
+    },
+    {
+      "full": "К",
+      "sound": "k",
+      "examples": {
+        "full": {
+          "word": "Китоб",
+          "sound": "kitob",
+          "meaning": "book"
+        }
+      }
+    },
+    {
+      "full": "Қ",
+      "sound": "q",
+      "examples": {
+        "full": {
+          "word": "Қалам",
+          "sound": "qalam",
+          "meaning": "pen"
+        }
+      }
+    },
+    {
+      "full": "Л",
+      "sound": "l",
+      "examples": {
+        "full": {
+          "word": "Моҳ",
+          "sound": "mokh",
+          "meaning": "moon"
+        }
+      }
+    },
+    {
+      "full": "М",
+      "sound": "m",
+      "examples": {
+        "full": {
+          "word": "Модар",
+          "sound": "modar",
+          "meaning": "mother"
+        }
+      }
+    },
+    {
+      "full": "Н",
+      "sound": "n",
+      "examples": {
+        "full": {
+          "word": "Осмон",
+          "sound": "osmon",
+          "meaning": "sky"
+        }
+      }
+    },
+    {
+      "full": "О",
+      "sound": "o",
+      "examples": {
+        "full": {
+          "word": "Тиреза",
+          "sound": "tireza",
+          "meaning": "window"
+        }
+      }
+    },
+    {
+      "full": "П",
+      "sound": "p",
+      "examples": {
+        "full": {
+          "word": "Падар",
+          "sound": "padar",
+          "meaning": "father"
+        }
+      }
+    },
+    {
+      "full": "Р",
+      "sound": "r",
+      "examples": {
+        "full": {
+          "word": "Даст",
+          "sound": "dast",
+          "meaning": "hand"
+        }
+      }
+    },
+    {
+      "full": "С",
+      "sound": "s",
+      "examples": {
+        "full": {
+          "word": "Офтоб",
+          "sound": "oftob",
+          "meaning": "sun"
+        }
+      }
+    },
+    {
+      "full": "Т",
+      "sound": "t",
+      "examples": {
+        "full": {
+          "word": "Телефон",
+          "sound": "telefon",
+          "meaning": "phone"
+        }
+      }
+    },
+    {
+      "full": "У",
+      "sound": "u",
+      "examples": {
+        "full": {
+          "word": "Кӯча",
+          "sound": "kucha",
+          "meaning": "street"
+        }
+      }
+    },
+    {
+      "full": "Ӯ",
+      "sound": "u",
+      "examples": {
+        "full": {
+          "word": "Ӯй",
+          "sound": "uy",
+          "meaning": "house"
+        }
+      }
+    },
+    {
+      "full": "Ф",
+      "sound": "f",
+      "examples": {
+        "full": {
+          "word": "Насаб",
+          "sound": "nasab",
+          "meaning": "surname"
+        }
+      }
+    },
+    {
+      "full": "Х",
+      "sound": "kh",
+      "examples": {
+        "full": {
+          "word": "Нон",
+          "sound": "non",
+          "meaning": "bread"
+        }
+      }
+    },
+    {
+      "full": "Ҳ",
+      "sound": "h",
+      "examples": {
+        "full": {
+          "word": "Ҳаво",
+          "sound": "havo",
+          "meaning": "weather"
+        }
+      }
+    },
+    {
+      "full": "Ч",
+      "sound": "ch",
+      "examples": {
+        "full": {
+          "word": "Соат",
+          "sound": "soat",
+          "meaning": "hour"
+        }
+      }
+    },
+    {
+      "full": "Ш",
+      "sound": "sh",
+      "examples": {
+        "full": {
+          "word": "Мактаб",
+          "sound": "maktab",
+          "meaning": "school"
+        }
+      }
+    },
+    {
+      "full": "Ъ",
+      "sound": "hard sign",
+      "examples": {
+        "full": {
+          "word": "Ворид",
+          "sound": "vorid",
+          "meaning": "entrance"
+        }
+      }
+    },
+    {
+      "full": "Э",
+      "sound": "e",
+      "examples": {
+        "full": {
+          "word": "Ин",
+          "sound": "in",
+          "meaning": "this"
+        }
+      }
+    },
+    {
+      "full": "Ю",
+      "sound": "yu",
+      "examples": {
+        "full": {
+          "word": "Ҷануб",
+          "sound": "janub",
+          "meaning": "south"
+        }
+      }
+    },
+    {
+      "full": "Я",
+      "sound": "ya",
+      "examples": {
+        "full": {
+          "word": "Себ",
+          "sound": "seb",
+          "meaning": "apple"
+        }
+      }
+    }
+  ],
+
+  "vowelSigns": {
+    "a": "а",
+    "e": "е",
+    "i": "и",
+    "o": "о",
+    "u": "у",
+    "uu": "ӯ"
+  },
+
+  "vocabulary": [
+    { "word": "Салом", "sound": "salam", "meaning": "hello" },
+    { "word": "Ташаккур", "sound": "tashakkur", "meaning": "thank you" },
+    { "word": "Лутфан", "sound": "lutfan", "meaning": "please" },
+    { "word": "Ҳа", "sound": "ha", "meaning": "yes" },
+    { "word": "Не", "sound": "ne", "meaning": "no" },
+    { "word": "Ман", "sound": "man", "meaning": "I" },
+    { "word": "Ту", "sound": "tu", "meaning": "you (informal)" },
+    { "word": "Шумо", "sound": "shumo", "meaning": "you (formal)" },
+    { "word": "Ӯ", "sound": "u", "meaning": "he" },
+    { "word": "Ӯ", "sound": "u", "meaning": "she" },
+    { "word": "Рӯз", "sound": "ruz", "meaning": "day" },
+    { "word": "Шаб", "sound": "shab", "meaning": "night" },
+    { "word": "Дӯст", "sound": "dust", "meaning": "friend" },
+    { "word": "Оила", "sound": "oila", "meaning": "family" },
+    { "word": "Ишқ", "sound": "ishq", "meaning": "love" },
+    { "word": "Таъом", "sound": "taom", "meaning": "food" },
+    { "word": "Нӯш", "sound": "nush", "meaning": "drink" },
+    { "word": "Хона", "sound": "khona", "meaning": "house" },
+    { "word": "Шаҳр", "sound": "shakhr", "meaning": "city" },
+    { "word": "Кишвар", "sound": "kishvar", "meaning": "country" }
+  ],
+
+  "sentences": [
+    {
+      "tajik": "Салом, чӣ хел?",
+      "transliteration": "Salam, chi khel?",
+      "english": "Hello, how are you?",
+      "words": ["Салом", "чӣ", "хел"]
+    },
+    {
+      "tajik": "Ман забони тоҷикро меомӯзам",
+      "transliteration": "Man zaboni tojikro meomuzam",
+      "english": "I am learning Tajik",
+      "words": ["Ман", "забони", "тоҷикро", "меомӯзам"]
+    },
+    {
+      "tajik": "Ман саг дорам",
+      "transliteration": "Man sag doram",
+      "english": "I have a dog",
+      "words": ["Ман", "саг", "дорам"]
+    },
+    {
+      "tajik": "Имрӯз рӯзи хуб аст",
+      "transliteration": "Imruz ruzi khub ast",
+      "english": "Today is a good day",
+      "words": ["Имрӯз", "рӯзи", "хуб", "аст"]
+    },
+    {
+      "tajik": "Ман хӯрдан дӯст дорам",
+      "transliteration": "Man khurdan dust daram",
+      "english": "I love to eat",
+      "words": ["Ман", "хӯрдан", "дӯст", "дорам"]
+    },
+    {
+      "tajik": "Хонаи шумо кӣ ҷой аст?",
+      "transliteration": "Khonai shumo koi joy ast?",
+      "english": "Where is your house?",
+      "words": ["Хонаи", "шумо", "кӣ", "ҷой", "аст"]
+    },
+    {
+      "tajik": "Хонаи ман калон аст",
+      "transliteration": "Khonai man kalan ast",
+      "english": "My house is big",
+      "words": ["Хонаи", "ман", "калон", "аст"]
+    },
+    {
+      "tajik": "Ман ба хона рафтан мехоҳам",
+      "transliteration": "Man ba khona raftan mekhoham",
+      "english": "I want to go home",
+      "words": ["Ман", "ба", "хона", "рафтан", "мехоҳам"]
+    },
+    {
+      "tajik": "Об сард аст",
+      "transliteration": "Ob sard ast",
+      "english": "The water is cold",
+      "words": ["Об", "сард", "аст"]
+    },
+    {
+      "tajik": "Ман об менӯшам",
+      "transliteration": "Man ob menusham",
+      "english": "I drink water",
+      "words": ["Ман", "об", "менӯшам"]
+    },
+    {
+      "tajik": "Дӯсти ман хуб аст",
+      "transliteration": "Dusti man khub ast",
+      "english": "My friend is good",
+      "words": ["Дӯсти", "ман", "хуб", "аст"]
+    },
+    {
+      "tajik": "Мо ба мактаб меравем",
+      "transliteration": "Mo ba maktab meravem",
+      "english": "We go to school",
+      "words": ["Мо", "ба", "мактаб", "меравем"]
+    },
+    {
+      "tajik": "Китоб ҷолиб аст",
+      "transliteration": "Kitob jolib ast",
+      "english": "The book is interesting",
+      "words": ["Китоб", "ҷолиб", "аст"]
+    },
+    {
+      "tajik": "Ман китоб мехӯнам",
+      "transliteration": "Man kitob mekhunam",
+      "english": "I read a book",
+      "words": ["Ман", "китоб", "мехӯнам"]
+    },
+    {
+      "tajik": "Офтоб дураст мегардад",
+      "transliteration": "Oftob durast megardad",
+      "english": "The sun shines",
+      "words": ["Офтоб", "дураст", "мегардад"]
+    },
+    {
+      "tajik": "Моҳ зебо аст",
+      "transliteration": "Mokh zebo ast",
+      "english": "The moon is beautiful",
+      "words": ["Моҳ", "зебо", "аст"]
+    }
+  ],
+
+  "stories": {
+    "story1": {
+      "title": "The Family",
+      "content": [
+        { "word": "Ин", "sound": "in", "meaning": "this" },
+        { "word": "оилаи", "sound": "oilai", "meaning": "my" },
+        { "word": "ман", "sound": "man", "meaning": "family" },
+        { "word": "аст", "sound": "ast", "meaning": "is" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Падари", "sound": "padari", "meaning": "my" },
+        { "word": "ман", "sound": "man", "meaning": "father" },
+        { "word": "дар", "sound": "dar", "meaning": "works" },
+        { "word": "офис", "sound": "ofis", "meaning": "in office" },
+        { "word": "кор", "sound": "kor", "meaning": "does" },
+        { "word": "мекунад", "sound": "mekunad", "meaning": "does" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Модари", "sound": "modari", "meaning": "mother" },
+        { "word": "ман", "sound": "man", "meaning": "my" },
+        { "word": "ошхона", "sound": "oshkhona", "meaning": "in kitchen" },
+        { "word": "таъом", "sound": "taom", "meaning": "food" },
+        { "word": "тайёр", "sound": "tayer", "meaning": "prepares" },
+        { "word": "мекунад", "sound": "mekunad", "meaning": "does" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Ман", "sound": "man", "meaning": "I have" },
+        { "word": "бародарам", "sound": "barodaram", "meaning": "brother" },
+        { "word": "ва", "sound": "va", "meaning": "and" },
+        { "word": "хоҳарам", "sound": "khoharam", "meaning": "sister" },
+        { "word": "дорам", "sound": "doram", "meaning": "have" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Мо", "sound": "mo", "meaning": "we" },
+        { "word": "оилаи", "sound": "oilai", "meaning": "our" },
+        { "word": "хешро", "sound": "kheshro", "meaning": "family" },
+        { "word": "бештарин", "sound": "beshtarin", "meaning": "very" },
+        { "word": "дӯст", "sound": "dust", "meaning": "love" },
+        { "word": "дорем", "sound": "dorem", "meaning": "have" },
+        { "word": ".", "sound": ".", "meaning": "." }
+      ]
+    },
+    "story2": {
+      "title": "At the Market",
+      "content": [
+        { "word": "Ман", "sound": "man", "meaning": "I" },
+        { "word": "ба", "sound": "ba", "meaning": "to" },
+        { "word": "бозор", "sound": "bozor", "meaning": "market" },
+        { "word": "меравам", "sound": "meravam", "meaning": "go" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Бозор", "sound": "bozor", "meaning": "market" },
+        { "word": "пур", "sound": "pur", "meaning": "full" },
+        { "word": "ва", "sound": "va", "meaning": "and" },
+        { "word": "шиш", "sound": "shish", "meaning": "busy" },
+        { "word": "аст", "sound": "ast", "meaning": "is" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Ман", "sound": "man", "meaning": "I" },
+        { "word": "себ", "sound": "seb", "meaning": "apple" },
+        { "word": "ва", "sound": "va", "meaning": "and" },
+        { "word": "нон", "sound": "non", "meaning": "bread" },
+        { "word": "харид", "sound": "kharid", "meaning": "buy" },
+        { "word": "мекунам", "sound": "mekunam", "meaning": "do" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Себҳо", "sound": "sebho", "meaning": "apples" },
+        { "word": "сабз", "sound": "sabz", "meaning": "green" },
+        { "word": "ва", "sound": "va", "meaning": "and" },
+        { "word": "хуш", "sound": "khush", "meaning": "tasty" },
+        { "word": "аст", "sound": "ast", "meaning": "are" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Нон", "sound": "non", "meaning": "bread" },
+        { "word": "тоза", "sound": "toza", "meaning": "fresh" },
+        { "word": "ва", "sound": "va", "meaning": "and" },
+        { "word": "гарм", "sound": "garm", "meaning": "warm" },
+        { "word": "аст", "sound": "ast", "meaning": "is" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Ман", "sound": "man", "meaning": "I" },
+        { "word": "ба", "sound": "ba", "meaning": "to" },
+        { "word": "фурӯшанда", "sound": "furushanda", "meaning": "seller" },
+        { "word": "пул", "sound": "pul", "meaning": "money" },
+        { "word": "медиҳам", "sound": "medihem", "meaning": "pay" },
+        { "word": ".", "sound": ".", "meaning": "." }
+      ]
+    },
+    "story3": {
+      "title": "A Day at School",
+      "content": [
+        { "word": "Ман", "sound": "man", "meaning": "I" },
+        { "word": "субҳ", "sound": "subh", "meaning": "in morning" },
+        { "word": "бармистам", "sound": "barmistam", "meaning": "get up" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Ман", "sound": "man", "meaning": "I" },
+        { "word": "ба", "sound": "ba", "meaning": "to" },
+        { "word": "мактаб", "sound": "maktab", "meaning": "school" },
+        { "word": "меравам", "sound": "meravam", "meaning": "go" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Муаллим", "sound": "mualim", "meaning": "teacher" },
+        { "word": "ба", "sound": "ba", "meaning": "to" },
+        { "word": "мо", "sound": "mo", "meaning": "us" },
+        { "word": "забони", "sound": "zaboni", "meaning": "language" },
+        { "word": "тоҷикро", "sound": "tojikro", "meaning": "Tajik" },
+        { "word": "таълим", "sound": "talim", "meaning": "teaches" },
+        { "word": "мекунад", "sound": "mekunad", "meaning": "does" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Мо", "sound": "mo", "meaning": "we" },
+        { "word": "дар", "sound": "dar", "meaning": "in" },
+        { "word": "дафтар", "sound": "daftar", "meaning": "notebook" },
+        { "word": "нависhta", "sound": "navishta", "meaning": "write" },
+        { "word": "мекунем", "sound": "mekunem", "meaning": "do" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Дӯстони", "sound": "dustoni", "meaning": "my friends" },
+        { "word": "ман", "sound": "man", "meaning": "my" },
+        { "word": "хуб", "sound": "khub", "meaning": "good" },
+        { "word": "аст", "sound": "ast", "meaning": "are" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Мо", "sound": "mo", "meaning": "we" },
+        { "word": "дар", "sound": "dar", "meaning": "on" },
+        { "word": "танфус", "sound": "tanfus", "meaning": "break" },
+        { "word": "бозӣ", "sound": "boz", "meaning": "play" },
+        { "word": "мекунем", "sound": "mekunem", "meaning": "do" },
+        { "word": ".", "sound": ".", "meaning": "." }
+      ]
+    },
+    "story4": {
+      "title": "In the Park",
+      "content": [
+        { "word": "Боғ", "sound": "bogh", "meaning": "park" },
+        { "word": "зебо", "sound": "zebo", "meaning": "beautiful" },
+        { "word": "аст", "sound": "ast", "meaning": "is" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Он", "sound": "on", "meaning": "there" },
+        { "word": "зиёде", "sound": "ziyode", "meaning": "there is" },
+        { "word": "дарахт", "sound": "arakht", "meaning": "many" },
+        { "word": "дарахт", "sound": "arakht", "meaning": "trees" },
+        { "word": "ва", "sound": "va", "meaning": "and" },
+        { "word": "гулҳо", "sound": "gulho", "meaning": "flowers" },
+        { "word": "аст", "sound": "ast", "meaning": "are" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Ман", "sound": "man", "meaning": "I" },
+        { "word": "бо", "sound": "bo", "meaning": "with" },
+        { "word": "саги", "sound": "sagi", "meaning": "my dog" },
+        { "word": "гаштан", "sound": "gashtan", "meaning": "walk" },
+        { "word": "мекунам", "sound": "mekunam", "meaning": "do" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Саг", "sound": "sag", "meaning": "the dog" },
+        { "word": "давад", "sound": "davad", "meaning": "runs" },
+        { "word": "ва", "sound": "va", "meaning": "and" },
+        { "word": "ҷаҳ мекунад", "sound": "jah mekunad", "meaning": "jumps" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Бачагон", "sound": "bachagon", "meaning": "children" },
+        { "word": "дар", "sound": "dar", "meaning": "on" },
+        { "word": "алока", "sound": "aloka", "meaning": "grass" },
+        { "word": "бозӣ", "sound": "boz", "meaning": "play" },
+        { "word": "мекунанд", "sound": "mekunand", "meaning": "do" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Офтоб", "sound": "oftob", "meaning": "sun" },
+        { "word": "дар", "sound": "dar", "meaning": "in" },
+        { "word": "осмон", "sound": "osmon", "meaning": "sky" },
+        { "word": "дураст", "sound": "durast", "meaning": "shines" },
+        { "word": "мегардад", "sound": "megardad", "meaning": "shines" },
+        { "word": ".", "sound": ".", "meaning": "." }
+      ]
+    },
+    "story5": {
+      "title": "Cooking Dinner",
+      "content": [
+        { "word": "Ман", "sound": "man", "meaning": "I" },
+        { "word": "шом", "sound": "shom", "meaning": "dinner" },
+        { "word": "таъом", "sound": "taom", "meaning": "food" },
+        { "word": "тайёр", "sound": "tayer", "meaning": "prepare" },
+        { "word": "мекунам", "sound": "mekunam", "meaning": "do" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Ман", "sound": "man", "meaning": "I" },
+        { "word": "барои", "sound": "baroi", "meaning": "for" },
+        { "word": "салат", "sound": "salat", "meaning": "salad" },
+        { "word": "сабзавот", "sound": "sabzavot", "meaning": "vegetables" },
+        { "word": "бур", "sound": "bur", "meaning": "cut" },
+        { "word": "мекунам", "sound": "mekunam", "meaning": "do" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Ман", "sound": "man", "meaning": "I" },
+        { "word": "дар", "sound": "dar", "meaning": "in" },
+        { "word": "танур", "sound": "tanur", "meaning": "oven" },
+        { "word": "гӯшт", "sound": "gusht", "meaning": "meat" },
+        { "word": "тайёр", "sound": "tayer", "meaning": "prepare" },
+        { "word": "мекунам", "sound": "mekunam", "meaning": "do" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Бӯй", "sound": "buy", "meaning": "smell" },
+        { "word": "хуб", "sound": "khub", "meaning": "good" },
+        { "word": "ва", "sound": "va", "meaning": "and" },
+        { "word": "ширин", "sound": "shirin", "meaning": "sweet" },
+        { "word": "аст", "sound": "ast", "meaning": "is" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Оила", "sound": "oila", "meaning": "family" },
+        { "word": "як", "sound": "yak", "meaning": "together" },
+        { "word": "хӯрда", "sound": "khurda", "meaning": "eats" },
+        { "word": "мекунад", "sound": "mekunad", "meaning": "does" },
+        { "word": ".", "sound": ".", "meaning": "." }
+      ]
+    },
+    "story6": {
+      "title": "Tajik Mountains",
+      "content": [
+        { "word": "Кӯҳҳои", "sound": "kukhhoi", "meaning": "mountains" },
+        { "word": "тоҷикистон", "sound": "tojikiston", "meaning": "of Tajikistan" },
+        { "word": "зебо", "sound": "zebo", "meaning": "beautiful" },
+        { "word": "аст", "sound": "ast", "meaning": "are" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Он", "sound": "on", "meaning": "there" },
+        { "word": "зиёде", "sound": "ziyode", "meaning": "there is" },
+        { "word": "зиёде", "sound": "ziyode", "meaning": "there is" },
+        { "word": "зиёде", "sound": "ziyode", "meaning": "there is" },
+        { "word": "ҳайвонҳо", "sound": "hayvonho", "meaning": "animals" },
+        { "word": "зиёде", "sound": "ziyode", "meaning": "there is" },
+        { "word": "зиёде", "sound": "ziyode", "meaning": "there is" },
+        { "word": "зиёде", "sound": "ziyode", "meaning": "there is" },
+        { "word": "аст", "sound": "ast", "meaning": "are" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Чӯпорчилон", "sound": "chuporchilon", "meaning": "herders" },
+        { "word": "ҳайвонҳоро", "sound": "hayvonhoro", "meaning": "animals" },
+        { "word": "парвариш", "sound": "parvarish", "meaning": "herd" },
+        { "word": "мекунанд", "sound": "mekunand", "meaning": "do" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Мо", "sound": "mo", "meaning": "we" },
+        { "word": "чой", "sound": "choy", "meaning": "tea" },
+        { "word": "менӯшем", "sound": "menushem", "meaning": "drink" },
+        { "word": ".", "sound": ".", "meaning": "." },
+        { "word": "Кӯҳҳои", "sound": "kukhhoi", "meaning": "mountains" },
+        { "word": "тоҷикистон", "sound": "tojikiston", "meaning": "of Tajikistan" },
+        { "word": "зебо", "sound": "zebo", "meaning": "beautiful" },
+        { "word": "аст", "sound": "ast", "meaning": "are" },
+        { "word": ".", "sound": ".", "meaning": "." }
+      ]
+    }
+  }
+}
